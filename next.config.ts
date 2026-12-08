@@ -3,6 +3,18 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
+  images: {
+    // Official cover art (Apple), video thumbnails (YouTube), artist and press photos
+    remotePatterns: [
+      { protocol: "https", hostname: "*.mzstatic.com" },
+      { protocol: "https", hostname: "i.ytimg.com" },
+      { protocol: "https", hostname: "images.genius.com" },
+      { protocol: "https", hostname: "rollingstoneindia.com", pathname: "/wp-content/uploads/**" },
+      { protocol: "https", hostname: "www.seedhemaut.com", pathname: "/wp-content/**" },
+      { protocol: "https", hostname: "www.vice.com", pathname: "/wp-content/uploads/**" },
+      { protocol: "https", hostname: "upload.wikimedia.org", pathname: "/wikipedia/commons/**" },
+    ],
+  },
   partialPrefetching: true,
   turbopack: {
     rules: {

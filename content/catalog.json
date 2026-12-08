@@ -1,0 +1,5239 @@
+{
+ "generatedAt": "2026-12-08",
+ "artist": {
+  "name": "Seedhe Maut",
+  "appleId": 1233336608,
+  "spotifyId": "2oBG74gAocPMFv6Ij9ykdo",
+  "youtubeChannel": "UCV9Mdim99sdyd56EqKJ52fg",
+  "youtubeHandle": "@SeedheMaut",
+  "website": "https://www.seedhemaut.com/",
+  "store": "https://maal.seedhemaut.com/"
+ },
+ "members": [
+  {
+   "slug": "encore",
+   "alias": "Encore ABJ",
+   "name": "Abhijay Negi",
+   "from": "Pauri Garhwal, Uttarakhand",
+   "appleId": 1112331589
+  },
+  {
+   "slug": "calm",
+   "alias": "Calm",
+   "name": "Siddhant Sharma",
+   "from": "Nainital, Uttarakhand",
+   "appleId": null
+  }
+ ],
+ "releases": [
+  {
+   "id": "am-t1112331392",
+   "slug": "savage",
+   "title": "Savage",
+   "kind": "pre-duo",
+   "credit": "both",
+   "artists": "Encore ABJ & Calm",
+   "date": "2016-05-24",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ce/6c/a7/ce6ca785-87db-6916-de5d-e1c189c084ab/190374698979.jpg/600x600bb.jpg",
+   "appleId": 1112331392,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "New Delhi Mixtape - Khatarnaak - EP",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Savage",
+     "artists": "Encore ABJ & Calm",
+     "durationMs": 192560,
+     "appleTrackId": 1112331392,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b8/47/d3/b847d30a-c0ca-e696-4d3e-15b6890b2339/mzaf_15660075063954877087.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": "Encore ABJ and Calm on the same track, a year before seedhe maut officially formed.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1112331392"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1233336603",
+   "slug": "seedhe-maut-anthem",
+   "title": "Seedhe Maut Anthem",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Sez on the Beat",
+   "date": "2017-05-08",
+   "datePrecision": "day",
+   "label": "Elements",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/c2/31/0e/c2310e04-a6ca-5417-fd56-91a10a0d1e4e/5054526994553_1.jpg/600x600bb.jpg",
+   "appleId": 1233336603,
+   "spotifyAlbumId": "7FV0MdDCLBs3mAPZ1dMB7Y",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Seedhe Maut Anthem",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 198117,
+     "appleTrackId": 1233336761,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/56/b9/91/56b991fb-1cda-7a31-f07d-4765ee76bb85/mzaf_6780852801065367621.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": "Their first song together as a duo.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1233336603"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804720075",
+   "slug": "2-ka-pahada",
+   "title": "2 Ka Pahada",
+   "kind": "ep",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2017-05-20",
+   "datePrecision": "day",
+   "label": "Elements Agency India",
+   "trackCount": 5,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/89/54/4f895409-a288-e473-0e14-1aafa783d65b/199066202494.jpg/600x600bb.jpg",
+   "appleId": 1804720075,
+   "spotifyAlbumId": "08HCrEgjq84tD7OmYYkGJE",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Seedhe Maut Anthem",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 198117,
+     "appleTrackId": 1804720088,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/83/70/0783707b-a84b-b104-90a2-c10c90573335/mzaf_9005486151776299871.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 2,
+     "title": "Royalty",
+     "artists": "Seedhe Maut",
+     "durationMs": 300729,
+     "appleTrackId": 1804720092,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/3d/c4/623dc4b2-dcea-31ab-ca68-13475babbe1c/mzaf_15604929919792489873.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 3,
+     "title": "Classsikh Maut",
+     "artists": "Seedhe Maut & Prabh Deep",
+     "durationMs": 192737,
+     "appleTrackId": 1804720095,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/cc/68/74cc688c-c6f8-3552-59b0-fe8a2ec1766e/mzaf_6480182362469741005.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 4,
+     "title": "Stay Calm",
+     "artists": "Seedhe Maut & Calm",
+     "durationMs": 103801,
+     "appleTrackId": 1804720098,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/9d/5e/ec9d5e32-4ee8-ff7d-1be8-182f8a814d5e/mzaf_824763170878865999.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 5,
+     "title": "Keh Chuka, Pt. 1",
+     "artists": "Seedhe Maut",
+     "durationMs": 179212,
+     "appleTrackId": 1804720253,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/e6/e1/c7e6e1f4-d6e9-fe7e-db26-d2ccf3d0806e/mzaf_3386545364493999340.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": "Debut EP, produced entirely by Sez on the Beat. Calm still rapped partly in English.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804720075"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1529408635",
+   "slug": "sunno",
+   "title": "Sunno",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Raga, Encore ABJ & HindiRapSoldier",
+   "date": "2017-07-05",
+   "datePrecision": "day",
+   "label": "Raga, Encore ABJ & HindiRapSoldier",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/33/7f/06/337f064f-2b7b-dd09-8ed2-284feee2343d/5054526996946.jpg/600x600bb.jpg",
+   "appleId": 1529408635,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Sunno",
+     "artists": "Raga, Encore ABJ & HindiRapSoldier",
+     "durationMs": 234683,
+     "appleTrackId": 1529408640,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/e9/94/a4e994a1-f44c-3f66-2788-0c8c8535bb60/mzaf_7328855224487325014.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1529408635"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1528797038",
+   "slug": "drifting",
+   "title": "Drifting",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Frappe Ash, Yungsta & Encore ABJ",
+   "date": "2017-12-10",
+   "datePrecision": "day",
+   "label": "Frappe Ash, Yungsta & Encore ABJ",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a4/95/d1/a495d1d8-61c1-eae1-ed60-704d18fab3fc/5054526417519.jpg/600x600bb.jpg",
+   "appleId": 1528797038,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Drifting",
+     "artists": "Frappe Ash, Yungsta & Encore ABJ",
+     "durationMs": 218438,
+     "appleTrackId": 1528797040,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/1d/73/02/1d730271-ad3d-18fa-1d89-9412c6b5d293/mzaf_32935512297880747.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1528797038"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1811207562",
+   "slug": "class-sikh-maut-vol-ii",
+   "title": "Class-Sikh Maut, Vol. II",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Prabh Deep",
+   "date": "2018-04-27",
+   "datePrecision": "day",
+   "label": "Artist Aloud_APP",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/34/a6/ca34a688-6dc4-de0f-25b3-36aeb83ebe42/8903245268728_Cover.jpg/600x600bb.jpg",
+   "appleId": 1811207562,
+   "spotifyAlbumId": "1nBH6yJVZ8GvZ7i8anzQ0n",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Class-Sikh Maut, Vol. II",
+     "artists": "Seedhe Maut & Prabh Deep",
+     "durationMs": 142163,
+     "appleTrackId": 1811207564,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/f0/6d/0af06de2-228c-3086-50ad-3c7edf54e5f8/mzaf_13970576188710052836.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1811207562"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1529326836",
+   "slug": "ohh-no-feat-seedhe-maut",
+   "title": "Ohh No",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Yungsta & Frappe Ash",
+   "date": "2018-07-18",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ae/f4/55/aef45576-3d42-7a7e-11c0-2e4bd028e0a4/5054526346161.jpg/600x600bb.jpg",
+   "appleId": 1529326836,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Showtime",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Ohh No (feat. Seedhe Maut)",
+     "artists": "Yungsta & Frappe Ash",
+     "durationMs": 258823,
+     "appleTrackId": 1529326836,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/61/2d/e2612ddf-8098-0860-66f1-10ed4cdd15f1/mzaf_3701763476005514772.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1529326836"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "web-dekh",
+   "slug": "dekh",
+   "title": "Dekh",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Dee MC feat. Yungsta & Seedhe Maut",
+   "date": "2018-08-18",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": null,
+   "appleId": null,
+   "spotifyAlbumId": null,
+   "youtube": "W-LffkVij3Q",
+   "project": null,
+   "tracks": [],
+   "note": null,
+   "sources": [
+    {
+     "label": "Dee MC (Facebook announcement)",
+     "url": "https://www.facebook.com/DeeMCOfficial/posts/2046816691995508/"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804727756",
+   "slug": "shaktimaan",
+   "title": "Shaktimaan",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Sez on the Beat",
+   "date": "2018-08-30",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/90/5b/9d905b19-591a-13d1-7001-0c6308a928ac/199066647738.jpg/600x600bb.jpg",
+   "appleId": 1804727756,
+   "spotifyAlbumId": "6H1EdwWmCZnvn3XNhT9ZeL",
+   "youtube": "JfqZ9R1pK-w",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Shaktimaan",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 185778,
+     "appleTrackId": 1804727764,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/8c/9a/ab8c9a06-777a-f7d2-8c2f-1c43ddc8331d/mzaf_4600979867595145306.plus.aac.p.m4a",
+     "youtube": "JfqZ9R1pK-w"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804727756"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1529319602",
+   "slug": "bol-beta",
+   "title": "Bol Beta",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Yungsta & Encore ABJ",
+   "date": "2018-11-13",
+   "datePrecision": "day",
+   "label": "Yungsta & Encore ABJ",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/08/c0/e008c045-df13-092b-8598-ac1a7fa77d31/193436055987.jpg/600x600bb.jpg",
+   "appleId": 1529319602,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Bol Beta",
+     "artists": "Yungsta & Encore ABJ",
+     "durationMs": 158683,
+     "appleTrackId": 1529319604,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/e7/34/9de73444-4dae-1ce2-6241-681d3a9d6372/mzaf_9986060499820090957.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1529319602"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804727444",
+   "slug": "kranti",
+   "title": "Kranti",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Sez on the Beat",
+   "date": "2018-12-27",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/f9/11/69f911c9-c0dc-2e03-6e81-8a7179b597a8/199066647325.jpg/600x600bb.jpg",
+   "appleId": 1804727444,
+   "spotifyAlbumId": "5mb3pDzAFcFsxxK6uiwqTu",
+   "youtube": "g8YB5kuDbZo",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Kranti",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 120085,
+     "appleTrackId": 1804727448,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/34/d9/cc34d93e-38bc-350d-b2d5-9c0e09e561fd/mzaf_11758481154875490957.plus.aac.p.m4a",
+     "youtube": "g8YB5kuDbZo"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804727444"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804729497",
+   "slug": "bayaan",
+   "title": "Bayaan",
+   "kind": "album",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Sez on the Beat",
+   "date": "2018-12-28",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 12,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/a2/1b/6ea21b60-3155-9aac-fdd8-0579af266a1c/199066651063.jpg/600x600bb.jpg",
+   "appleId": 1804729497,
+   "spotifyAlbumId": "5qyN4bhan8tF5heKYofAjF",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Intro",
+     "artists": "Seedhe Maut",
+     "durationMs": 25714,
+     "appleTrackId": 1804729501,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/66/79/75667953-9fcd-bfb9-cdf5-969b2246e745/mzaf_12227091338928733864.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 2,
+     "title": "Shaktimaan",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 185778,
+     "appleTrackId": 1804729505,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/72/89/607289ce-5af8-4ed3-b1cc-0c0fb7152e20/mzaf_8180542841730822807.plus.aac.p.m4a",
+     "youtube": "JfqZ9R1pK-w"
+    },
+    {
+     "n": 3,
+     "title": "Gehraiyaan (feat. Vaksh)",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 222982,
+     "appleTrackId": 1804729511,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/33/33/86333386-85c5-82b1-c7ee-453e25d9b58b/mzaf_6441203934102260621.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 4,
+     "title": "Uss Din",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 182609,
+     "appleTrackId": 1804729513,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/7a/8a/537a8ab2-f981-5a6f-71b6-140369048d1c/mzaf_5843662532672349884.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 5,
+     "title": "Jolly (skit)",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 23393,
+     "appleTrackId": 1804729518,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/28/a6/fd28a670-f9e0-2d03-0fab-e9ee6c18c566/mzaf_12359016418734497294.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 6,
+     "title": "Meri Baggi",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 198529,
+     "appleTrackId": 1804729822,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/04/17/e90417e4-2c92-6fcb-1b74-aa1260c78eb9/mzaf_4496272114388390743.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 7,
+     "title": "Dehshat",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 176112,
+     "appleTrackId": 1804729826,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/67/77/dc677756-ef60-a2fa-d91b-14adbb25c8b6/mzaf_13392440754884069486.plus.aac.p.m4a",
+     "youtube": "QxbiSDStQzw"
+    },
+    {
+     "n": 8,
+     "title": "Pnp",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 181088,
+     "appleTrackId": 1804729836,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/8a/5f/648a5fdd-ddb9-087a-b1f8-33fc9d4dd0af/mzaf_310017540147798568.plus.aac.p.m4a",
+     "youtube": "3Qw7PfvxFWA"
+    },
+    {
+     "n": 9,
+     "title": "Pankh (feat. Bawari Basanti)",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 227784,
+     "appleTrackId": 1804729838,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/53/90/815390d2-7128-bd21-9ede-9201dfa3dc36/mzaf_17779241300270894746.plus.aac.p.m4a",
+     "youtube": "x_pgqDX9eSc"
+    },
+    {
+     "n": 10,
+     "title": "Edokdog (skit)",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 37846,
+     "appleTrackId": 1804729841,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/d4/8c/32d48ce3-c353-a760-589f-8ef2c1ecff3e/mzaf_9272414637702160137.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 11,
+     "title": "Kyu",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 308762,
+     "appleTrackId": 1804730030,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/49/9d/4f499d57-3f58-9d3c-0d14-2ada6d5ea39b/mzaf_7731338617533124477.plus.aac.p.m4a",
+     "youtube": "yOJQyZJcRso"
+    },
+    {
+     "n": 12,
+     "title": "Chalta Reh",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 230187,
+     "appleTrackId": 1804730033,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/cb/89/b2cb89f2-c0fe-41c4-50d5-689cbd508540/mzaf_5305141605593317832.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": "Debut album. Working title was 'Kranti'. Produced by Sez on the Beat.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804729497"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804727643",
+   "slug": "saans-le",
+   "title": "Saans Le",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Sez on the Beat",
+   "date": "2019-04-11",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/01/8ee201fd-e3f2-a81b-8a55-adb7e9f91bdc/199066647271.jpg/600x600bb.jpg",
+   "appleId": 1804727643,
+   "spotifyAlbumId": "4QCsOdMaVRBPIDgLML7vEh",
+   "youtube": "mR_kqRzXn0M",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Saans Le",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 190986,
+     "appleTrackId": 1804727657,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/fa/57/e1fa578e-e24b-54a3-db62-bdac340eaed8/mzaf_4751641410246838020.plus.aac.p.m4a",
+     "youtube": "mR_kqRzXn0M"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804727643"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1547654552",
+   "slug": "seedhe-maut-interlude-feat-seedhe-maut",
+   "title": "Seedhe Maut Interlude",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Tienas",
+   "date": "2019-06-28",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/b7/19/00b71940-97f9-b9b0-b9ed-1cc4df5ee556/193436163804.jpg/600x600bb.jpg",
+   "appleId": 1547654552,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "O",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Seedhe Maut Interlude (feat. Seedhe Maut)",
+     "artists": "Tienas",
+     "durationMs": 179628,
+     "appleTrackId": 1547654552,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/b4/e0/f6b4e003-e64d-8972-8075-2a17e4b7f858/mzaf_10026643838283115371.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1547654552"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-6778394062",
+   "slug": "show-me",
+   "title": "Show Me",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Kidshot",
+   "date": "2019-07-15",
+   "datePrecision": "day",
+   "label": "Kidshot",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/91/41/f6914129-4d6c-56aa-36c6-cfe76d9cf915/3616402843816.png/600x600bb.jpg",
+   "appleId": 6778394062,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Show Me (feat. Encore ABJ)",
+     "artists": "Kidshot",
+     "durationMs": 211766,
+     "appleTrackId": 6778394063,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/ac/08/b6ac08f3-d327-931f-0b15-243e4abffd4e/mzaf_16733236351713906037.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/6778394062"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1528933381",
+   "slug": "wish-you-were-here-feat-rae-encore-abj",
+   "title": "Wish You Were Here",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Frappe Ash",
+   "date": "2019-08-29",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/46/b6/f8/46b6f891-3782-0394-dce7-18bc75927963/193436173889.jpg/600x600bb.jpg",
+   "appleId": 1528933381,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Bet You Know",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Wish You Were Here (feat. Rae & Encore ABJ)",
+     "artists": "Frappe Ash",
+     "durationMs": 280000,
+     "appleTrackId": 1528933381,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a8/ca/a2/a8caa23b-cf14-fcaa-db56-3624ac5e8beb/mzaf_13626523263475859669.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1528933381"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804727521",
+   "slug": "101",
+   "title": "101",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2019-10-11",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/c7/4e/bbc74efd-51ec-00b8-dba4-73915f3322bc/199066647547.jpg/600x600bb.jpg",
+   "appleId": 1804727521,
+   "spotifyAlbumId": "5SeVV6F1gp6GKlyNnNZIvY",
+   "youtube": "IUFPs3j341k",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "101",
+     "artists": "Seedhe Maut",
+     "durationMs": 197154,
+     "appleTrackId": 1804727528,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/10/b2/e510b216-6ad8-68a1-3eba-e88b35400618/mzaf_16890335230133883757.plus.aac.p.m4a",
+     "youtube": "IUFPs3j341k"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804727521"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1550339542",
+   "slug": "chalo-chalein",
+   "title": "Chalo Chalein",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Ritviz",
+   "date": "2019-12-23",
+   "datePrecision": "day",
+   "label": "Ritviz",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/40/25/51402500-fe22-aa54-14bd-6a0743286f1d/3616403041662_cover.jpg/600x600bb.jpg",
+   "appleId": 1550339542,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Chalo Chalein (feat. Seedhe Maut)",
+     "artists": "Ritviz",
+     "durationMs": 184371,
+     "appleTrackId": 1550339545,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/e6/9d/b7e69d54-360a-ade6-bc9e-ab8751c53673/mzaf_12720476197983488646.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1550339542"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1804732728",
+   "slug": "scalp-dem",
+   "title": "Scalp Dem",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Delhi Sultanate & Seedhe Maut",
+   "date": "2019-12-27",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/ff/8b/bdff8b3f-6e48-ec54-5c8e-35afecb12bae/199066601273.jpg/600x600bb.jpg",
+   "appleId": 1804732728,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Sound of resistance, Vol. 1",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Scalp Dem",
+     "artists": "Delhi Sultanate & Seedhe Maut",
+     "durationMs": 164256,
+     "appleTrackId": 1804732728,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/1f/69/be1f6961-6c73-c00a-5f51-840da559b9e1/mzaf_5887005595722129190.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": "Politically charged collab with Delhi Sultanate.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1804732728"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804727473",
+   "slug": "mmm",
+   "title": "MMM",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Sez on the Beat",
+   "date": "2020-02-29",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/42/f1/ff42f1a1-f5fd-3e4e-8d5e-7b979ec7d316/199066650783.jpg/600x600bb.jpg",
+   "appleId": 1804727473,
+   "spotifyAlbumId": "0dqrrYuOfx3r15GjJ3OSWT",
+   "youtube": "pJQVFwtzrZM",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "MMM",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 277647,
+     "appleTrackId": 1804727479,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/39/f3/9139f327-1d2f-8fb0-e654-3bef3765c4b5/mzaf_9012355205654386803.plus.aac.p.m4a",
+     "youtube": "pJQVFwtzrZM"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804727473"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804728329",
+   "slug": "yaad",
+   "title": "Yaad",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2020-02-29",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/e1/66/b3e16615-9553-2502-9ff7-280e304203c5/199066647745.jpg/600x600bb.jpg",
+   "appleId": 1804728329,
+   "spotifyAlbumId": "4lX8Xr28V0cvIWEPCCHtoP",
+   "youtube": "pJQVFwtzrZM",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Yaad",
+     "artists": "Seedhe Maut",
+     "durationMs": 146071,
+     "appleTrackId": 1804728336,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/cd/82/19cd82e0-6304-2216-67ba-f0399447159b/mzaf_13565714527776178064.plus.aac.p.m4a",
+     "youtube": "pJQVFwtzrZM"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804728329"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1508425174",
+   "slug": "ghar-pe-raho",
+   "title": "Ghar Pe Raho",
+   "kind": "single",
+   "credit": "encore",
+   "artists": "Encore ABJ & Akash Shravan",
+   "date": "2020-04-22",
+   "datePrecision": "day",
+   "label": "Encore ABJ",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3a/89/a0/3a89a036-19e7-51a6-bbcf-048b718ff368/193436211185_01_img001.jpg/600x600bb.jpg",
+   "appleId": 1508425174,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Ghar Pe Raho",
+     "artists": "Encore ABJ & Akash Shravan",
+     "durationMs": 146488,
+     "appleTrackId": 1508425358,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0a/e3/88/0ae38834-ed07-2472-7b5c-77e7cca95866/mzaf_17016466824404190995.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1508425174"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804728548",
+   "slug": "ball",
+   "title": "Ball",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2020-05-01",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/af/87/d9af87c8-07c1-c7eb-b619-bed374f98ed0/199066647592.jpg/600x600bb.jpg",
+   "appleId": 1804728548,
+   "spotifyAlbumId": "58bL3mQvjNHEqkNufY9N56",
+   "youtube": "D0sK9NUtbwA",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Ball",
+     "artists": "Seedhe Maut",
+     "durationMs": 181500,
+     "appleTrackId": 1804728557,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/70/7e/b5707e45-b41b-f1ae-1b43-57321969fce6/mzaf_14047060922080769999.plus.aac.p.m4a",
+     "youtube": "D0sK9NUtbwA"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804728548"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1531329659",
+   "slug": "roshni",
+   "title": "Roshni",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Ritviz, Seedhe Maut & Sickflip",
+   "date": "2020-06-19",
+   "datePrecision": "day",
+   "label": "SickFlip, Ritviz & Seedhe Maut",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9b/02/9d/9b029d9e-cbb3-afcb-6c88-a3edced9d298/166.jpg/600x600bb.jpg",
+   "appleId": 1531329659,
+   "spotifyAlbumId": "27KyEgaluOMGNdtKud8Axt",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Roshni",
+     "artists": "Ritviz, Seedhe Maut & Sickflip",
+     "durationMs": 174000,
+     "appleTrackId": 1531329664,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/ba/2d/d5ba2d29-7817-4254-32f1-fcab0854d143/mzaf_15240751718038790989.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1531329659"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804728258",
+   "slug": "do-guna",
+   "title": "Do Guna",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2020-07-17",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/0e/25/970e25fb-cc26-5c75-615a-3521694f2c7f/199066647608.jpg/600x600bb.jpg",
+   "appleId": 1804728258,
+   "spotifyAlbumId": "0RJ0Vz9aVjdDG7fumWntr8",
+   "youtube": "wjN3Ued41GY",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Do Guna",
+     "artists": "Seedhe Maut",
+     "durationMs": 154750,
+     "appleTrackId": 1804728381,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/6d/ee/f46deebd-d9f3-6b6a-3d79-5a63da8b2a36/mzaf_2477177951562123234.plus.aac.p.m4a",
+     "youtube": "wjN3Ued41GY"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804728258"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804728343",
+   "slug": "dum-pishaach",
+   "title": "Dum Pishaach",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Karan Kanchan",
+   "date": "2020-09-11",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/7b/80/7f7b809a-d11c-9ce8-d11b-0d6e065f0afe/199066647707.jpg/600x600bb.jpg",
+   "appleId": 1804728343,
+   "spotifyAlbumId": "6OB0OXvSwzn0ZMCBihuGav",
+   "youtube": "ESAloNQSrPM",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Dum Pishaach",
+     "artists": "Seedhe Maut & Karan Kanchan",
+     "durationMs": 128219,
+     "appleTrackId": 1804728349,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/cd/c5/8fcdc50b-7cb3-bd38-efc2-6a31657b9342/mzaf_18214053655404885766.plus.aac.p.m4a",
+     "youtube": "ESAloNQSrPM"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804728343"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804713994",
+   "slug": "no-enema",
+   "title": "No Enema",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Foreign Beggars, Seedhe Maut & Sez on the Beat",
+   "date": "2021-01-22",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/97/63/33976307-f2d9-7a66-7c7c-7f31d69cc0a7/199066174609.jpg/600x600bb.jpg",
+   "appleId": 1804713994,
+   "spotifyAlbumId": "7qCNIWFZltOxO34czXEi1U",
+   "youtube": "_R_A4NYXapY",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "No Enema",
+     "artists": "Foreign Beggars, Seedhe Maut & Sez on the Beat",
+     "durationMs": 282405,
+     "appleTrackId": 1804713997,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/f1/fd/66f1fd37-32ff-a726-e05c-5a6dfa1160be/mzaf_9059034636609982103.plus.aac.p.m4a",
+     "youtube": "_R_A4NYXapY"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804713994"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804709380",
+   "slug": "namastute",
+   "title": "Namastute",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2021-02-26",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/3c/10/8c3c1016-be7e-666c-225d-00b671fb38e0/199066150108.jpg/600x600bb.jpg",
+   "appleId": 1804709380,
+   "spotifyAlbumId": "1Zdzlzilu4FIDBIY9xs1gl",
+   "youtube": "YuWUJg3Kdks",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Namastute",
+     "artists": "Seedhe Maut",
+     "durationMs": 120188,
+     "appleTrackId": 1804709383,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/d5/e9/7bd5e9b5-fad5-bd9d-5fb0-85a1d7bc2dd1/mzaf_12155719856930481920.plus.aac.p.m4a",
+     "youtube": "YuWUJg3Kdks"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804709380"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1558938747",
+   "slug": "hi-ram-remix",
+   "title": "Hi Ram [Remix]",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "A. Roy",
+   "date": "2021-03-19",
+   "datePrecision": "day",
+   "label": "Roygin",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/a8/e8/bea8e871-439d-e5aa-d8b0-2189809949f9/artwork.jpg/600x600bb.jpg",
+   "appleId": 1558938747,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Hi Ram (feat. Encore ABJ) [Remix]",
+     "artists": "A. Roy",
+     "durationMs": 145304,
+     "appleTrackId": 1558938749,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/c5/29/07/c52907e7-0fcb-aa1f-1966-c5dc3bcf6414/mzaf_7989389592723621861.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1558938747"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1807523128",
+   "slug": "sar-utha",
+   "title": "Sar Utha",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Zero Chill",
+   "date": "2021-03-22",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/e9/44/aee94491-fb74-775b-d2a6-3a6a09af7550/199066109861.jpg/600x600bb.jpg",
+   "appleId": 1807523128,
+   "spotifyAlbumId": "1tN3f5IcWzo1seNnZ2EwEb",
+   "youtube": "6J6Dx6bEdXs",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Sar Utha",
+     "artists": "Seedhe Maut & Zero Chill",
+     "durationMs": 145000,
+     "appleTrackId": 1807523148,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/ba/08/33ba08f0-7d71-8d4e-de1e-e00f901fc911/mzaf_12077728557072954269.plus.aac.p.m4a",
+     "youtube": "6J6Dx6bEdXs"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1807523128"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804708557",
+   "slug": "naamcheen",
+   "title": "Naamcheen",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2021-06-01",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/63/2c/d5632c10-ef6d-5e43-d824-26be1d67e3dc/199066123546.jpg/600x600bb.jpg",
+   "appleId": 1804708557,
+   "spotifyAlbumId": "5ppiBjMYDk8Fp4Z6N6dAlS",
+   "youtube": "3buqwoYKkL4",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Naamcheen",
+     "artists": "Seedhe Maut",
+     "durationMs": 162474,
+     "appleTrackId": 1804708558,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/56/0c/fa560ce2-34d1-a771-1a75-df46d088dcec/mzaf_12991360161362933027.plus.aac.p.m4a",
+     "youtube": "3buqwoYKkL4"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804708557"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804705345",
+   "slug": "nanchaku",
+   "title": "Nanchaku",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & MC Stan",
+   "date": "2021-07-23",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/6d/a1/596da17c-fd83-c0ab-e623-893aaec91028/199066180778.jpg/600x600bb.jpg",
+   "appleId": 1804705345,
+   "spotifyAlbumId": "0upzsVluR5fpPawRDioZkC",
+   "youtube": "3beb3HXqCms",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Nanchaku",
+     "artists": "Seedhe Maut & MC Stan",
+     "durationMs": 193116,
+     "appleTrackId": 1804705354,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/0f/69/800f690b-83a6-dcaf-6c83-bc0ab574d824/mzaf_10887405131657749904.plus.aac.p.m4a",
+     "youtube": "3beb3HXqCms"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804705345"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804733505",
+   "slug": "na",
+   "title": "न",
+   "kind": "mixtape",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2021-09-08",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 10,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/86/13/018613ab-76b9-4442-b32d-53d9da2bc117/199066660614.jpg/600x600bb.jpg",
+   "appleId": 1804733505,
+   "spotifyAlbumId": "33qQKSQVEeiZqFketHflZF",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Namastute",
+     "artists": "Seedhe Maut",
+     "durationMs": 120188,
+     "appleTrackId": 1804733870,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/a2/57/3ea25722-3aa7-5ec2-057f-9f50eb6ba086/mzaf_3734589676272562309.plus.aac.p.m4a",
+     "youtube": "YuWUJg3Kdks"
+    },
+    {
+     "n": 2,
+     "title": "Naamcheen",
+     "artists": "Seedhe Maut",
+     "durationMs": 162474,
+     "appleTrackId": 1804733875,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/07/b3/5407b30b-031a-43be-79f7-34d6676f3ce5/mzaf_3705691351932336307.plus.aac.p.m4a",
+     "youtube": "3buqwoYKkL4"
+    },
+    {
+     "n": 3,
+     "title": "No Enema",
+     "artists": "Foreign Beggars, Seedhe Maut & Sez on the Beat",
+     "durationMs": 282405,
+     "appleTrackId": 1804733878,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/53/46/5853461e-0e76-0cfd-9c9f-abf726471b5f/mzaf_7031972068464904784.plus.aac.p.m4a",
+     "youtube": "_R_A4NYXapY"
+    },
+    {
+     "n": 4,
+     "title": "Nanchaku",
+     "artists": "Seedhe Maut & MC Stan",
+     "durationMs": 193116,
+     "appleTrackId": 1804733883,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/9b/6b/419b6bd1-ed9a-e746-9f82-ac5ad59e75be/mzaf_6182940405216403328.plus.aac.p.m4a",
+     "youtube": "3beb3HXqCms"
+    },
+    {
+     "n": 5,
+     "title": "Nafrat",
+     "artists": "Seedhe Maut & DJ SA",
+     "durationMs": 164308,
+     "appleTrackId": 1804733885,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/3f/7a/eb3f7a0a-18cb-44b7-95db-6ff8578e80f2/mzaf_9444135266850311328.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 6,
+     "title": "Nazarbhattu Freestyle",
+     "artists": "Seedhe Maut",
+     "durationMs": 148984,
+     "appleTrackId": 1804733887,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/54/4c/f4544c8a-3c12-76bb-b817-084a33d86bbe/mzaf_10523519956101332218.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 7,
+     "title": "Nawazuddin",
+     "artists": "Seedhe Maut",
+     "durationMs": 192000,
+     "appleTrackId": 1804733890,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/4c/be/7a4cbe64-27e2-11b8-df74-d46c046733c8/mzaf_6308562380530836518.plus.aac.p.m4a",
+     "youtube": "nTK0OEAzctM"
+    },
+    {
+     "n": 8,
+     "title": "Na Jaaye",
+     "artists": "Seedhe Maut",
+     "durationMs": 199024,
+     "appleTrackId": 1804733892,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/34/a4/d934a477-6bf9-3fe0-4910-88538f534903/mzaf_4437406713283117423.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 9,
+     "title": "Nadaan",
+     "artists": "Seedhe Maut",
+     "durationMs": 208142,
+     "appleTrackId": 1804733895,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/d4/fc/84d4fc8c-0708-e080-639c-34d44b0180c9/mzaf_3517669015408483613.plus.aac.p.m4a",
+     "youtube": "GMGi2p63ga0"
+    },
+    {
+     "n": 10,
+     "title": "Natkhat",
+     "artists": "Seedhe Maut",
+     "durationMs": 192000,
+     "appleTrackId": 1804733898,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/6b/d9/326bd9fc-07dd-c88c-0daa-5060b6e852da/mzaf_16687766826605941493.plus.aac.p.m4a",
+     "youtube": "k9vnITNHqoM"
+    }
+   ],
+   "note": "Mixtape with 'Nanchaku' (ft. MC Stan) and 'No Enema' (ft. Foreign Beggars).",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804733505"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "web-sheh-maat",
+   "slug": "sheh-maat",
+   "title": "Sheh Maat",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2021-10-01",
+   "datePrecision": "month",
+   "label": null,
+   "trackCount": 1,
+   "artwork": null,
+   "appleId": null,
+   "spotifyAlbumId": null,
+   "youtube": "2vzlh8srwSs",
+   "project": null,
+   "tracks": [],
+   "note": "Anthem for the Chess Super League, made with Samay Raina and Sagar Shah.",
+   "sources": [
+    {
+     "label": "YouTube (The Orchard)",
+     "url": "https://www.youtube.com/watch?v=bd2PwhmYnUY"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": false,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1593180649",
+   "slug": "jama-kar",
+   "title": "Jama Kar",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "MC Altaf, Karan Kanchan & Seedhe Maut",
+   "date": "2021-11-16",
+   "datePrecision": "day",
+   "label": "Gully Gang Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7d/c6/12/7dc61275-aa38-a926-302e-077cef68d8f1/cover.jpg/600x600bb.jpg",
+   "appleId": 1593180649,
+   "spotifyAlbumId": "63zSAE7el24bx7PvQKex5B",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Jama Kar",
+     "artists": "MC Altaf, Karan Kanchan & Seedhe Maut",
+     "durationMs": 207750,
+     "appleTrackId": 1593180791,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/31/0d/51310da3-5334-d571-7db9-cd2257424738/mzaf_5682760637277614601.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1593180649"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804725962",
+   "slug": "nayaab",
+   "title": "Nayaab",
+   "kind": "album",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Sez on the Beat",
+   "date": "2022-05-27",
+   "datePrecision": "day",
+   "label": "Azadi Records / The MVMNT",
+   "trackCount": 16,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/41/71/b84171ff-de77-3505-af3d-41a5b8d37fc4/199066166178.jpg/600x600bb.jpg",
+   "appleId": 1804725962,
+   "spotifyAlbumId": "6MnnkXHBXsSShgPiQNHOH1",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Nayaab",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 127453,
+     "appleTrackId": 1804725969,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/b8/09/1cb809a9-20d9-478f-6d43-482ffef4929f/mzaf_6600902438628752156.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 2,
+     "title": "Toh Kya",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 180129,
+     "appleTrackId": 1804725971,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/8e/e4/6c8ee4c5-86dd-1d07-c948-25c0604d530c/mzaf_5474539476765960881.plus.aac.p.m4a",
+     "youtube": "7TCXqyCK6yE"
+    },
+    {
+     "n": 3,
+     "title": "Hoshiyaar",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 193907,
+     "appleTrackId": 1804725978,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/46/5e/51465eb0-905a-46d2-9798-a725d139e95f/mzaf_9708664241485670106.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 4,
+     "title": "Anaadi",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 198871,
+     "appleTrackId": 1804726592,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/b7/86/33b78692-9ec3-ae6c-8424-d841649e70f2/mzaf_13803527655850007989.plus.aac.p.m4a",
+     "youtube": "UcnIQSufHkc"
+    },
+    {
+     "n": 5,
+     "title": "Dum Ghutte",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 202159,
+     "appleTrackId": 1804726596,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/c3/3a/0ac33a50-400d-aa47-eae7-10abb83745ff/mzaf_4848997984916572049.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 6,
+     "title": "Maina",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 228814,
+     "appleTrackId": 1804726601,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/23/b5/ae23b5d7-1df1-e2b1-447e-8cd687e5b426/mzaf_17709020153150876334.plus.aac.p.m4a",
+     "youtube": "ET8-iGMow2A"
+    },
+    {
+     "n": 7,
+     "title": "Choti Soch",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 128167,
+     "appleTrackId": 1804726608,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/e7/14/efe71473-91e3-6998-71f5-04def93f2a06/mzaf_14299914519641303105.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 8,
+     "title": "Gandi Aulaad",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 217634,
+     "appleTrackId": 1804726911,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/a2/45/00a24583-e699-1e92-bac5-dc98e5e2d3e5/mzaf_4255599268725429568.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 9,
+     "title": "Khoj",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 219885,
+     "appleTrackId": 1804726914,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/74/9d/5c749d66-ce81-1168-4060-43b6131ab0b6/mzaf_7217726326591633480.plus.aac.p.m4a",
+     "youtube": "e04zr2dpHdY"
+    },
+    {
+     "n": 10,
+     "title": "Kohra",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 246129,
+     "appleTrackId": 1804726919,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/b7/8b/95b78b7b-77ed-068d-590a-3f79c94837fd/mzaf_13958024491905349381.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 11,
+     "title": "Jua",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 161071,
+     "appleTrackId": 1804726920,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/a5/74/1da57494-b05a-8dcf-3c5f-1a4852ecf0af/mzaf_368963183913061720.plus.aac.p.m4a",
+     "youtube": "WtZ4_lCCTZU"
+    },
+    {
+     "n": 12,
+     "title": "Rajdhani",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 266747,
+     "appleTrackId": 1804726924,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/c0/71/cdc07118-76b5-d8ce-d959-e35bb8c26127/mzaf_9649774703794065152.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 13,
+     "title": "Chidiya Udd",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 126090,
+     "appleTrackId": 1804726934,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/57/7a/c5577a8d-3417-c547-1e5e-7ba4e0cbb81b/mzaf_15845026430740328888.plus.aac.p.m4a",
+     "youtube": "nbw96QEJJGM"
+    },
+    {
+     "n": 14,
+     "title": "Batti (feat. Ab 17)",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 188333,
+     "appleTrackId": 1804726937,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/1f/51/551f5164-8dd5-4dac-20fd-b70d655cb1a8/mzaf_1459754311930769706.plus.aac.p.m4a",
+     "youtube": "Fk0ySAL1dLs"
+    },
+    {
+     "n": 15,
+     "title": "Teen Dost",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 168008,
+     "appleTrackId": 1804727455,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/fa/75/90fa7562-62dd-d30e-bacb-19728ad08b67/mzaf_9964617799133286448.plus.aac.p.m4a",
+     "youtube": "y-PF51nSwFI"
+    },
+    {
+     "n": 16,
+     "title": "Marne Ke Baad Bhi... (feat. Aabha Pusalkar)",
+     "artists": "Seedhe Maut & Sez on the Beat",
+     "durationMs": 211679,
+     "appleTrackId": 1804727460,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/8c/15/568c153a-57aa-94d6-20ec-a474259128dd/mzaf_6932757532508082588.plus.aac.p.m4a",
+     "youtube": "tj7Tupbk9X0"
+    }
+   ],
+   "note": "Second studio album, two years in the making. 'Anaadi' won Best Music Video at the 7th Radio City Freedom Awards.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804725962"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1635239737",
+   "slug": "sanki",
+   "title": "Sanki",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Ikka, Seedhe Maut, Raga & Aghor",
+   "date": "2022-07-26",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/09/7c/b1/097cb1b5-7965-4cda-ffcf-77413340a1aa/cover.jpg/600x600bb.jpg",
+   "appleId": 1635239737,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Nishu",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Sanki",
+     "artists": "Ikka, Seedhe Maut, Raga & Aghor",
+     "durationMs": 298692,
+     "appleTrackId": 1635239737,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/4e/20/e64e201b-a4c1-4846-519a-0e194576fa67/mzaf_6078759285497700625.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1635239737"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804711441",
+   "slug": "naalla-freestyle",
+   "title": "नalla Freestyle",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & DJ SA",
+   "date": "2022-09-13",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/98/c3/9398c3aa-23ff-8b44-0307-39d0f99affa4/199066158227.jpg/600x600bb.jpg",
+   "appleId": 1804711441,
+   "spotifyAlbumId": "6EQv8xJLg9a2QENKD4l0Qz",
+   "youtube": "60jigrI_owU",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "नalla Freestyle",
+     "artists": "Seedhe Maut & DJ SA",
+     "durationMs": 177317,
+     "appleTrackId": 1804711448,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/26/d0/b726d045-9aa8-c008-9a9f-24fbf978af66/mzaf_5420134015596505276.plus.aac.p.m4a",
+     "youtube": "60jigrI_owU"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804711441"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804706263",
+   "slug": "wait-for-you",
+   "title": "Wait For You",
+   "kind": "single",
+   "credit": "encore",
+   "artists": "Encore ABJ, Karan Kanchan & Talhah Yunus",
+   "date": "2023-01-31",
+   "datePrecision": "day",
+   "label": "Encore ABJ, Karan Kanchan, Talhah Yunus",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/39/76/a23976c3-f4db-99e0-de62-0b2bbddb8e2e/199066187807.jpg/600x600bb.jpg",
+   "appleId": 1804706263,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Wait For You",
+     "artists": "Encore ABJ, Karan Kanchan & Talhah Yunus",
+     "durationMs": 220416,
+     "appleTrackId": 1804706484,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/cc/e9/81cce9f0-1ddd-8e1f-29de-4a3fe7d81e3f/mzaf_939207480197916529.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804706263"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1672584143",
+   "slug": "holi-re-rasiya",
+   "title": "Holi Re Rasiya",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Mahan, Maithili Thakur & Seedhe Maut",
+   "date": "2023-02-21",
+   "datePrecision": "day",
+   "label": "Universal Music India Pvt. Ltd.",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/37/2d/8e/372d8e0c-28d9-7209-fa72-4365287c6627/23UMGIM17517.rgb.jpg/600x600bb.jpg",
+   "appleId": 1672584143,
+   "spotifyAlbumId": "4bU4zFI8HVRIsnI7CDNs3C",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Holi Re Rasiya (feat. Ravi Kishan)",
+     "artists": "Mahan, Maithili Thakur & Seedhe Maut",
+     "durationMs": 223882,
+     "appleTrackId": 1672584156,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/6f/43/946f43f2-6a56-9c3c-d763-dcb791174a90/mzaf_18323357452289831088.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1672584143"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1804723509",
+   "slug": "11k",
+   "title": "11K",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2023-02-23",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/0b/b2/0a0bb206-9520-3091-0bc4-18320bf129c9/199066199831.jpg/600x600bb.jpg",
+   "appleId": 1804723509,
+   "spotifyAlbumId": "1lHbJ1cz4u8u5PckCeIajV",
+   "youtube": "Q5r9-k7xYGw",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "11K",
+     "artists": "Seedhe Maut",
+     "durationMs": 174222,
+     "appleTrackId": 1804723514,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/80/4e/d9804e56-dec4-0d84-82fa-e09b2f77ba7e/mzaf_14204380448185048588.plus.aac.p.m4a",
+     "youtube": "Q5r9-k7xYGw"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1804723509"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1804723420",
+   "slug": "sukoon",
+   "title": "Sukoon",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Prabh Deep, GD 47 & Encore ABJ",
+   "date": "2023-03-02",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/98/a2/5998a2cd-afc5-b92d-04d9-7c592d9ca2ed/199066205938.jpg/600x600bb.jpg",
+   "appleId": 1804723420,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Bhram (Deluxe)",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Sukoon",
+     "artists": "Prabh Deep, GD 47 & Encore ABJ",
+     "durationMs": 270020,
+     "appleTrackId": 1804723420,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/98/6b/ce986b0a-488f-d8ad-b74f-7b6066cc4a9e/mzaf_15339017219551529056.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1804723420"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1680937022",
+   "slug": "taakat",
+   "title": "Taakat",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & DJ SA",
+   "date": "2023-04-08",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4c/64/77/4c647768-7c77-67a2-a49d-621ce952e335/8445162876230.jpg/600x600bb.jpg",
+   "appleId": 1680937022,
+   "spotifyAlbumId": "1wCFlTyFzJhKWKcM83EyVa",
+   "youtube": "FcmaxpvkSKo",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Taakat (feat. Lil Bhavi)",
+     "artists": "Seedhe Maut & DJ SA",
+     "durationMs": 156263,
+     "appleTrackId": 1680937490,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/4f/51/184f511f-8dfb-851a-d711-78a97e9fb797/mzaf_16671871092973085712.plus.aac.p.m4a",
+     "youtube": "FcmaxpvkSKo"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1680937022"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1791052526",
+   "slug": "7-30",
+   "title": "7:30",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Bhaktaaa, Seedhe Maut, KYABC & Hisab",
+   "date": "2023-04-21",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/2a/93/762a934f-183d-69a8-1c5e-d68d367d0869/199066546987.jpg/600x600bb.jpg",
+   "appleId": 1791052526,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Kaan Ke Neeche",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "7:30",
+     "artists": "Bhaktaaa, Seedhe Maut, KYABC & Hisab",
+     "durationMs": 184375,
+     "appleTrackId": 1791052526,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/be/1a/52be1aa9-5dae-925e-5852-146389d72cff/mzaf_2289640913259643208.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1791052526"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1686065296",
+   "slug": "hausla",
+   "title": "Hausla",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2023-04-29",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c5/e2/38/c5e23883-0dd8-9f03-e3b2-05dfc67addaa/8445162893794.jpg/600x600bb.jpg",
+   "appleId": 1686065296,
+   "spotifyAlbumId": "7bqXbCKo6pGydBFIwtTQSp",
+   "youtube": "dm2RHGYRtas",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Hausla",
+     "artists": "Seedhe Maut",
+     "durationMs": 138667,
+     "appleTrackId": 1686065314,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/3f/8c/763f8c5e-19dc-3c60-5d33-5faeac2c667d/mzaf_3330104109908270717.plus.aac.p.m4a",
+     "youtube": "dm2RHGYRtas"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1686065296"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1683098243",
+   "slug": "dilli",
+   "title": "Dilli",
+   "kind": "feature",
+   "credit": "calm",
+   "artists": "Sez on the Beat, Yungsta & Frappe Ash",
+   "date": "2023-05-04",
+   "datePrecision": "day",
+   "label": "THE MVMNT / MASS APPEAL",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/ea/19/1fea19ee-a4c3-c0e0-fa71-4f4f9c1b9196/197188675035.jpg/600x600bb.jpg",
+   "appleId": 1683098243,
+   "spotifyAlbumId": null,
+   "youtube": "pGm7MGwQF3Q",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Dilli (feat. Calm)",
+     "artists": "Yungsta, Sez on the Beat & Frappe Ash",
+     "durationMs": 173932,
+     "appleTrackId": 1683098254,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3e/88/b6/3e88b642-191a-9ee4-87ca-fc5db469a890/mzaf_4732858112832179579.plus.aac.p.m4a",
+     "youtube": "pGm7MGwQF3Q"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1683098243"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": "Yungsta × Sez on the Beat 'MEEN' credits",
+   "project": null
+  },
+  {
+   "id": "am-1689044400",
+   "slug": "k-pot",
+   "title": "K-Pot",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Knorr",
+   "date": "2023-05-24",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fd/48/3b/fd483b6f-2a71-554b-4eed-73f2662d85d1/8445162906050.jpg/600x600bb.jpg",
+   "appleId": 1689044400,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "K-Pot (feat. Seedhe Maut)",
+     "artists": "Knorr",
+     "durationMs": 124959,
+     "appleTrackId": 1689044408,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/bb/82/e4/bb82e4ef-3acf-3253-761d-577fb81f6fa5/mzaf_2767009480348636800.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1689044400"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1693862265",
+   "slug": "w",
+   "title": "W",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2023-06-23",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/68/1d/8a/681d8a12-8157-8e45-4c23-383dbddcd7e4/8445162928281.jpg/600x600bb.jpg",
+   "appleId": 1693862265,
+   "spotifyAlbumId": "4Du7NG5OjLtKtbhLIJ5sZI",
+   "youtube": "_9ITzdU4mlU",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "W",
+     "artists": "Seedhe Maut",
+     "durationMs": 180902,
+     "appleTrackId": 1693862567,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e2/3a/73/e23a7338-c930-6259-d027-06f145792ce9/mzaf_658377382287663289.plus.aac.p.m4a",
+     "youtube": "_9ITzdU4mlU"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1693862265"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1692925117",
+   "slug": "bhussi",
+   "title": "Bhussi",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "KSHMR, Seedhe Maut & Karan Kanchan",
+   "date": "2023-06-30",
+   "datePrecision": "day",
+   "label": "Mass Appeal / Dharma Worldwide",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1d/e1/f0/1de1f0aa-8781-6714-2964-7a57d494e64c/197189044496.jpg/600x600bb.jpg",
+   "appleId": 1692925117,
+   "spotifyAlbumId": "1bRdFGU7FkyGzJdODQz3dj",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Bhussi",
+     "artists": "KSHMR, Seedhe Maut & Karan Kanchan",
+     "durationMs": 184000,
+     "appleTrackId": 1692925121,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fe/64/40/fe644032-a61b-9eb2-eafd-36e741a1254a/mzaf_3126120944050068254.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1692925117"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1697278627",
+   "slug": "joint-in-the-booth",
+   "title": "Joint in the Booth",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2023-07-16",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/c0/71/74c07191-39e4-275f-750e-4ceb8261378f/8445162941419.jpg/600x600bb.jpg",
+   "appleId": 1697278627,
+   "spotifyAlbumId": "1NpbpacOqQ2PcbG13QYECq",
+   "youtube": "ADVNZM-qrT4",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Joint in the Booth",
+     "artists": "Seedhe Maut",
+     "durationMs": 166286,
+     "appleTrackId": 1697278824,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4a/3f/44/4a3f4458-f888-1824-9ef4-563f9626e43b/mzaf_13415171105481442585.plus.aac.p.m4a",
+     "youtube": "ADVNZM-qrT4"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1697278627"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1698583833",
+   "slug": "tofa",
+   "title": "Tofa",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2023-07-18",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ca/79/b3/ca79b31d-bdf7-7de2-d2b9-6166403b3981/8445162945097.jpg/600x600bb.jpg",
+   "appleId": 1698583833,
+   "spotifyAlbumId": "16viAOZCAyEaoMHprs6Dkb",
+   "youtube": "6ChZKvgpkG8",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Tofa",
+     "artists": "Seedhe Maut",
+     "durationMs": 209250,
+     "appleTrackId": 1698583889,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/71/29/c3712973-aa6a-a913-53d9-6300eddbf02b/mzaf_14663798468332052128.plus.aac.p.m4a",
+     "youtube": "6ChZKvgpkG8"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1698583833"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1703238277",
+   "slug": "lunch-break",
+   "title": "Lunch Break",
+   "kind": "mixtape",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2023-08-19",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 30,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/97/00/d4/9700d4a5-393c-2441-60af-ba2d923a38e3/8445162961745.jpg/600x600bb.jpg",
+   "appleId": 1703238277,
+   "spotifyAlbumId": "6pfy67TobYnXA5vrNa2aCB",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "11K",
+     "artists": "Seedhe Maut",
+     "durationMs": 174222,
+     "appleTrackId": 1703238430,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/2c/5e/312c5e7f-1c89-7f81-95b2-3d1b4941cd6a/mzaf_8459662788590099577.plus.aac.p.m4a",
+     "youtube": "Q5r9-k7xYGw"
+    },
+    {
+     "n": 2,
+     "title": "Sick & Proper",
+     "artists": "Seedhe Maut",
+     "durationMs": 127007,
+     "appleTrackId": 1703238435,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/82/70/fe82706e-75c7-995b-bd84-723069f3abd8/mzaf_7531572580244552099.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 3,
+     "title": "Brand New",
+     "artists": "Seedhe Maut",
+     "durationMs": 139521,
+     "appleTrackId": 1703238658,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/45/b8/1745b813-a91b-105d-c762-140158fc7c1c/mzaf_17209128284130190770.plus.aac.p.m4a",
+     "youtube": "7pNo-geT_MA"
+    },
+    {
+     "n": 4,
+     "title": "Peace of Mind",
+     "artists": "Seedhe Maut, Lil Bhavi, Bhaskar & Ab 17",
+     "durationMs": 236769,
+     "appleTrackId": 1703238674,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/8e/f4/db8ef43e-5555-5f86-5b6c-b6d1cf4d453b/mzaf_5169025466915727298.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 5,
+     "title": "Pushpak Vimaan",
+     "artists": "Seedhe Maut & Sonnyjim",
+     "durationMs": 192600,
+     "appleTrackId": 1703238903,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/91/37/749137b5-4496-2e2a-6992-c52aa49a4fbd/mzaf_16398868379479096545.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 6,
+     "title": "Dikkat",
+     "artists": "Seedhe Maut & Hurricane",
+     "durationMs": 157869,
+     "appleTrackId": 1703238914,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/d6/81/44d68199-df20-af31-c4ec-5671cb28806c/mzaf_18440238303263380603.plus.aac.p.m4a",
+     "youtube": "hJfQ-J6SLlk"
+    },
+    {
+     "n": 7,
+     "title": "Kya Challa",
+     "artists": "Seedhe Maut",
+     "durationMs": 101419,
+     "appleTrackId": 1703239162,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/ea/36/a6ea365a-ff58-091b-5f0b-a6628860eb60/mzaf_15994693672364045466.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 8,
+     "title": "Fanne Khan",
+     "artists": "Seedhe Maut & Yungsta",
+     "durationMs": 242587,
+     "appleTrackId": 1703239169,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/1a/29/5a1a296d-fe99-bca0-a2c7-51e5f846f770/mzaf_4420232145188561592.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 9,
+     "title": "First Place",
+     "artists": "Seedhe Maut",
+     "durationMs": 118154,
+     "appleTrackId": 1703239175,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/db/6f/e4db6f8e-52e8-4a99-bc19-da7987fbe5ae/mzaf_8206584384039565447.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 10,
+     "title": "Champions",
+     "artists": "Seedhe Maut & Rawal",
+     "durationMs": 213938,
+     "appleTrackId": 1703239547,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/5b/fe/e95bfe5b-fd6c-6a71-6d99-7bf700138a3a/mzaf_1307637205035837574.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 11,
+     "title": "Baat Aisi Ghar Jaisi",
+     "artists": "Seedhe Maut",
+     "durationMs": 180111,
+     "appleTrackId": 1703239561,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/fd/bc/b0fdbcda-b086-16a1-d078-eae2cfd7bd96/mzaf_17237430501560958149.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 12,
+     "title": "Naam Kaam Sheher",
+     "artists": "Seedhe Maut, Qaab & Rebel 7",
+     "durationMs": 166286,
+     "appleTrackId": 1703239572,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/3b/d3/e03bd309-35fd-90a6-6feb-2a9fae604043/mzaf_12412011216654372893.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 13,
+     "title": "Pain",
+     "artists": "Seedhe Maut",
+     "durationMs": 164506,
+     "appleTrackId": 1703239885,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/48/23/4848230f-3597-32c6-a24c-37df623733b2/mzaf_9324134958868139842.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 14,
+     "title": "Hausla",
+     "artists": "Seedhe Maut",
+     "durationMs": 138667,
+     "appleTrackId": 1703239893,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/2a/86/7a2a8699-6f86-00a7-ee6e-d1e723e0babe/mzaf_1453555837504692706.plus.aac.p.m4a",
+     "youtube": "dm2RHGYRtas"
+    },
+    {
+     "n": 15,
+     "title": "Lunch Break",
+     "artists": "Seedhe Maut",
+     "durationMs": 141000,
+     "appleTrackId": 1703240266,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/95/d1/c595d1e4-3d30-a14f-2439-4db110979c8f/mzaf_16572558912392128798.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 16,
+     "title": "Asal G",
+     "artists": "Seedhe Maut, Talal Qureshi & Faris Shafi",
+     "durationMs": 221143,
+     "appleTrackId": 1703240287,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/99/c3/3399c3e2-fb6c-5186-593e-3bcf735f4d80/mzaf_296401626460602215.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 17,
+     "title": "Swah!",
+     "artists": "Seedhe Maut & Badshah",
+     "durationMs": 284014,
+     "appleTrackId": 1703240477,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/c4/73/4cc4734c-13c8-b79b-9e4e-e294a507ef9a/mzaf_14164811620771270452.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 18,
+     "title": "Focused Sedated",
+     "artists": "Seedhe Maut",
+     "durationMs": 175882,
+     "appleTrackId": 1703240495,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/60/aa/6260aab7-bac4-d5f8-8113-fdc5640bd093/mzaf_17472726931143918089.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 19,
+     "title": "Taakat (feat. Lil Bhavi)",
+     "artists": "Seedhe Maut & DJ SA",
+     "durationMs": 156263,
+     "appleTrackId": 1703240567,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/05/09/da050981-17fd-38cb-4819-99488d11c348/mzaf_16666122549111077200.plus.aac.p.m4a",
+     "youtube": "FcmaxpvkSKo"
+    },
+    {
+     "n": 20,
+     "title": "Off Beat",
+     "artists": "Seedhe Maut & Hurricane",
+     "durationMs": 180750,
+     "appleTrackId": 1703240583,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/2e/50/a22e50b8-f05c-ecad-9f7d-fd94b987ca47/mzaf_5789316528946097642.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 21,
+     "title": "Luka Chippi",
+     "artists": "Seedhe Maut & Bandzo3rd",
+     "durationMs": 141569,
+     "appleTrackId": 1703240868,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/1f/56/641f56eb-12c4-00f3-c138-73c76413dded/mzaf_6861855894418157344.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 22,
+     "title": "Khauf",
+     "artists": "Seedhe Maut",
+     "durationMs": 182400,
+     "appleTrackId": 1703240889,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/bd/9d/56bd9d36-109f-cae4-f602-212425671fa7/mzaf_15389855295753949150.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 23,
+     "title": "I Don't Miss That Life",
+     "artists": "Seedhe Maut",
+     "durationMs": 174316,
+     "appleTrackId": 1703240998,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/3c/32/a63c328e-4f1f-d0a7-2e9c-5162d93edc48/mzaf_4548985536391671531.plus.aac.p.m4a",
+     "youtube": "adhIpm4nwKU"
+    },
+    {
+     "n": 24,
+     "title": "Akatsuki",
+     "artists": "Seedhe Maut & Raga",
+     "durationMs": 155769,
+     "appleTrackId": 1703241008,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/4d/dc/654ddc24-e2df-ab51-7ef9-462fb748bc32/mzaf_2786319697530420652.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 25,
+     "title": "Khoon",
+     "artists": "Seedhe Maut & Sikander Kahlon",
+     "durationMs": 165231,
+     "appleTrackId": 1703241325,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/db/9f/6ddb9f49-9af5-a3fa-4e18-b112690ac54b/mzaf_11985356343143221601.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 26,
+     "title": "W",
+     "artists": "Seedhe Maut",
+     "durationMs": 180902,
+     "appleTrackId": 1703241331,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/14/7b/80147b25-8e6b-c40b-7e8c-9b48e73aa09e/mzaf_12110265692997118403.plus.aac.p.m4a",
+     "youtube": "_9ITzdU4mlU"
+    },
+    {
+     "n": 27,
+     "title": "Joint in the Booth",
+     "artists": "Seedhe Maut",
+     "durationMs": 166286,
+     "appleTrackId": 1703241338,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/00/63/5100631c-3a96-e8f9-349c-809bb33f6d09/mzaf_4891379067435147909.plus.aac.p.m4a",
+     "youtube": "ADVNZM-qrT4"
+    },
+    {
+     "n": 28,
+     "title": "Khatta Flow",
+     "artists": "Seedhe Maut & KR$NA",
+     "durationMs": 152415,
+     "appleTrackId": 1703241345,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/d7/9a/66d79a96-144b-ce30-b19a-0fc863777d98/mzaf_12885121542429284322.plus.aac.p.m4a",
+     "youtube": "qVcHlaFZf6A"
+    },
+    {
+     "n": 29,
+     "title": "Kavi",
+     "artists": "Seedhe Maut",
+     "durationMs": 213818,
+     "appleTrackId": 1703241755,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/f3/63/a5f36373-85fe-511f-24a8-2187cac45da6/mzaf_7551703372392710545.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 30,
+     "title": "Kehna Chahte Hain...",
+     "artists": "Seedhe Maut",
+     "durationMs": 107895,
+     "appleTrackId": 1703241947,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/cb/07/ebcb074a-267b-29d6-79bd-d1d0f76fe26b/mzaf_14886263710573724632.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": "30 tracks with KR$NA, Faris Shafi, Badshah, Raga and more. Their last project on Azadi Records.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1703238277"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t6776950845",
+   "slug": "hola-amigo",
+   "title": "Hola Amigo",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "KR$NA, Seedhe Maut & Umair",
+   "date": "2023-08-28",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/f2/96/c6f29642-396f-7bdf-f16d-5fd17d3b13bd/3617226757273.jpg/600x600bb.jpg",
+   "appleId": 6776950845,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "FAR FROM OVER - EP",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Hola Amigo",
+     "artists": "KR$NA, Seedhe Maut & Umair",
+     "durationMs": 226286,
+     "appleTrackId": 6776950845,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/86/59/56865927-b605-3ebc-4278-fe311f9a06e6/mzaf_16913666557178739232.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/6776950845"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1708920556",
+   "slug": "khoya-khoya-chaand",
+   "title": "Khoya Khoya Chaand",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Rebel 7, Encore ABJ & Huzur",
+   "date": "2023-10-13",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/41/76/54417605-e595-5de0-8537-1187dc110d6f/8445162983235.jpg/600x600bb.jpg",
+   "appleId": 1708920556,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Khoya Khoya Chaand",
+     "artists": "Rebel 7, Encore ABJ & Huzur",
+     "durationMs": 204890,
+     "appleTrackId": 1708920562,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/69/91/0f69919e-d0ad-bbb1-f4ca-dbe64229d832/mzaf_6894343131690090197.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1708920556"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1710152592",
+   "slug": "2-good",
+   "title": "2 Good",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Karan Kanchan, RANJ, Clifr & Seedhe Maut",
+   "date": "2023-10-20",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/1b/93/e51b93ad-86d9-f50c-ce29-02c2220b6b16/8445162989114.jpg/600x600bb.jpg",
+   "appleId": 1710152592,
+   "spotifyAlbumId": null,
+   "youtube": "cvyMQMcisqg",
+   "project": "Antihero",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "2 Good",
+     "artists": "Karan Kanchan, RANJ, Clifr & Seedhe Maut",
+     "durationMs": 189833,
+     "appleTrackId": 1710152592,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/73/94/70739490-96ea-bd96-8cde-fe816b224fd1/mzaf_5146232937565356680.plus.aac.p.m4a",
+     "youtube": "cvyMQMcisqg"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1710152592"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "web-change",
+   "slug": "change",
+   "title": "Change",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Shekhinah",
+   "date": "2024-01-01",
+   "datePrecision": "year",
+   "label": null,
+   "trackCount": 1,
+   "artwork": null,
+   "appleId": null,
+   "spotifyAlbumId": null,
+   "youtube": "OZWZn41Ow50",
+   "project": null,
+   "tracks": [],
+   "note": "Made for Jameson Distilled Sounds with South African singer Shekhinah.",
+   "sources": [
+    {
+     "label": "Jameson Distilled Sounds",
+     "url": "https://www.jamesonwhiskey.com/en/jameson-distilled-sounds-malaysia-year-one/sound-distillery-malaysia/"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": false,
+   "confirmedBy": null
+  },
+  {
+   "id": "web-guddi-check",
+   "slug": "guddi-check",
+   "title": "Guddi Check",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Pataka Boys (PAV4N, Sonnyjim, Kartik) feat. Seedhe Maut",
+   "date": "2024-01-01",
+   "datePrecision": "year",
+   "label": null,
+   "trackCount": 1,
+   "artwork": null,
+   "appleId": null,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Thugs From Amritsar",
+   "tracks": [],
+   "note": null,
+   "sources": [
+    {
+     "label": "Bandcamp",
+     "url": "https://pav4n.bandcamp.com/track/guddi-check-ft-seedhe-maut"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": false,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1724181273",
+   "slug": "asambhav-feat-seedhe-maut",
+   "title": "Asambhav",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Bhaskar & OG Lucifer",
+   "date": "2024-01-07",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/b9/b8/6ab9b8cf-e9df-f583-a249-2d52f9cf4e77/8447053051238.jpg/600x600bb.jpg",
+   "appleId": 1724181273,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Section 71 Deluxe",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Asambhav (feat. Seedhe Maut)",
+     "artists": "Bhaskar & OG Lucifer",
+     "durationMs": 177949,
+     "appleTrackId": 1724181273,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/f5/28/2ff52899-cda0-f5d2-864f-1823c2f3b7af/mzaf_18041839511979033908.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1724181273"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1722484134",
+   "slug": "mehenga",
+   "title": "Mehenga",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Rashmeet Kaur, Seedhe Maut & NDS",
+   "date": "2024-01-11",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/f2/84/45f28445-1d82-babe-9db1-9d5285eae569/cover.jpg/600x600bb.jpg",
+   "appleId": 1722484134,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "KAURA (Aura Of Kaur)",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Mehenga",
+     "artists": "Rashmeet Kaur, Seedhe Maut & NDS",
+     "durationMs": 185750,
+     "appleTrackId": 1722484134,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/e5/fa/dce5fae2-3b73-e5ec-15e9-4dcb70b156ec/mzaf_5926798926728755953.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1722484134"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1726345845",
+   "slug": "ishqa-da-jahaan",
+   "title": "Ishqa Da Jahaan",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Frappe Ash, Encore ABJ & Aman Sagar",
+   "date": "2024-01-31",
+   "datePrecision": "day",
+   "label": "Malsons Kala Kranti / Mass Appeal",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/06/0b/35/060b3519-1f3f-d665-3451-fa9456c0e23c/197190909333.jpg/600x600bb.jpg",
+   "appleId": 1726345845,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Ishqa Da Jahaan (feat. Amey)",
+     "artists": "Frappe Ash, Encore ABJ & Aman Sagar",
+     "durationMs": 222286,
+     "appleTrackId": 1726346247,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d7/00/87/d70087f6-6665-5873-f073-be5fc8b3b4e7/mzaf_2230592470355282555.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1726345845"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1727150652",
+   "slug": "shaayar",
+   "title": "Shaayar",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Bharat Chauhan & Seedhe Maut",
+   "date": "2024-02-03",
+   "datePrecision": "day",
+   "label": "Bharat Chauhan",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/47/31/024731b0-c7ff-571d-481e-f326e9f24b7b/197190997569.jpg/600x600bb.jpg",
+   "appleId": 1727150652,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Shaayar",
+     "artists": "Bharat Chauhan & Seedhe Maut",
+     "durationMs": 274104,
+     "appleTrackId": 1727150868,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/07/23/af0723f9-bd0a-5d3f-90b6-adbd55784be6/mzaf_11049401302310755867.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1727150652"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1736450031",
+   "slug": "bajenge",
+   "title": "Bajenge",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Badshah & Seedhe Maut",
+   "date": "2024-03-18",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/c7/32/a9c732cc-d880-1ee4-ff22-d01593ac6341/24UMGIM22464.rgb.jpg/600x600bb.jpg",
+   "appleId": 1736450031,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Ek Tha Raja",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Bajenge",
+     "artists": "Badshah & Seedhe Maut",
+     "durationMs": 220138,
+     "appleTrackId": 1736450031,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/0b/d6/e30bd68b-6b88-c5ca-6647-eb4137c82784/mzaf_16756787163298442105.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1736450031"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1741583850",
+   "slug": "passion",
+   "title": "Passion",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Dikshant Jain",
+   "date": "2024-03-30",
+   "datePrecision": "day",
+   "label": "DJ Music",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/ce/97/d0ce9721-48e4-fe63-67d5-52b88cb6c8b8/859785014708.png/600x600bb.jpg",
+   "appleId": 1741583850,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Passion (feat. Kaam Bhaari & Seedhe Maut)",
+     "artists": "Dikshant Jain",
+     "durationMs": 238923,
+     "appleTrackId": 1741583853,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/bc/f6/c1bcf685-1ec3-fb6a-862f-3209b0fe992b/mzaf_18100242326481959144.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1741583850"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1779260010",
+   "slug": "tour-shit",
+   "title": "Tour Shit!",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2024-04-06",
+   "datePrecision": "day",
+   "label": "Bhussi Entertainment Publishing",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/69/19/1169190d-6200-016a-d358-d802eba3af66/8447053246580.jpg/600x600bb.jpg",
+   "appleId": 1779260010,
+   "spotifyAlbumId": "5FLvheE30LARGH4YhQkwoo",
+   "youtube": "t_QZPzg-kTE",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Tour Shit!",
+     "artists": "Seedhe Maut",
+     "durationMs": 166875,
+     "appleTrackId": 1779260025,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/5e/c2/cf5ec263-d86d-3cb4-d51a-d108438af407/mzaf_7011570547914891526.plus.aac.p.m4a",
+     "youtube": "t_QZPzg-kTE"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1779260010"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1778043973",
+   "slug": "bure-din",
+   "title": "Bure Din",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2024-06-14",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/81/0c/07810ccd-24b4-44d3-86a4-70b66512c867/8447053241349.jpg/600x600bb.jpg",
+   "appleId": 1778043973,
+   "spotifyAlbumId": "4ZbE7hI1emhfsupJFKfXFq",
+   "youtube": "YlGTkStN5dw",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Bure Din (feat. Mick Jenkins)",
+     "artists": "Seedhe Maut",
+     "durationMs": 265000,
+     "appleTrackId": 1778044106,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/c2/be/5dc2be6e-2726-76f5-2176-614bdef4d6cb/mzaf_2772507320129012585.plus.aac.p.m4a",
+     "youtube": "YlGTkStN5dw"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1778043973"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1779939363",
+   "slug": "return-gift-freestyle",
+   "title": "Return Gift Freestyle",
+   "kind": "single",
+   "credit": "encore",
+   "artists": "Encore ABJ",
+   "date": "2024-06-16",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/e4/76/2de47606-99c6-fd4e-4847-f68128ba9fe8/8447053241363.jpg/600x600bb.jpg",
+   "appleId": 1779939363,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Return Gift Freestyle",
+     "artists": "Encore ABJ",
+     "durationMs": 149333,
+     "appleTrackId": 1779939368,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/5b/d2/425bd2ec-74a8-d1c2-e85a-f53c46651e17/mzaf_4401668303810260490.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1779939363"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1777837006",
+   "slug": "shutdown",
+   "title": "SHUTDOWN",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2024-06-27",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/22/fe/1b22fe77-3a1a-22b8-3e6d-69db6a8e7139/8447053238790.jpg/600x600bb.jpg",
+   "appleId": 1777837006,
+   "spotifyAlbumId": "76C0lzYMPNrZzvw9h6QVu0",
+   "youtube": "vgpH9go537Q",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "SHUTDOWN",
+     "artists": "Seedhe Maut",
+     "durationMs": 116308,
+     "appleTrackId": 1777837223,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/1c/03/ff1c03e4-6a9c-7211-6b45-6e321b740e1f/mzaf_11546715017408977541.plus.aac.p.m4a",
+     "youtube": "vgpH9go537Q"
+    }
+   ],
+   "note": "Part of the 'TT / Shutdown' diss against SOS.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1777837006"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1777087271",
+   "slug": "tt",
+   "title": "TT",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2024-06-27",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/86/26/478626bb-1047-c8da-e9eb-6cda58dff9b8/8447053238783.jpg/600x600bb.jpg",
+   "appleId": 1777087271,
+   "spotifyAlbumId": "12cKlUIJ3xgfvxdWl8Ads7",
+   "youtube": "vgpH9go537Q",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "TT",
+     "artists": "Seedhe Maut",
+     "durationMs": 237014,
+     "appleTrackId": 1777087520,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/77/03/6e7703be-6419-7f90-ae5b-d3cbea219544/mzaf_16147551904806474213.plus.aac.p.m4a",
+     "youtube": "vgpH9go537Q"
+    }
+   ],
+   "note": "Part of the 'TT / Shutdown' diss against SOS.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1777087271"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1777087355",
+   "slug": "kaanch-ke-ghar",
+   "title": "Kaanch Ke Ghar",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2024-06-28",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/fc/f5/e6fcf59b-9f16-c889-951d-236dfa61c1c2/8447053238813.jpg/600x600bb.jpg",
+   "appleId": 1777087355,
+   "spotifyAlbumId": "7czkv8CdtFMSL3BVCINS50",
+   "youtube": "-TqG6O1YfXA",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Kaanch Ke Ghar",
+     "artists": "Seedhe Maut",
+     "durationMs": 332538,
+     "appleTrackId": 1777087364,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/0a/f9/9f0af96c-2a4b-5e73-4f26-ccdeabf58185/mzaf_16771128080110695180.plus.aac.p.m4a",
+     "youtube": "-TqG6O1YfXA"
+    }
+   ],
+   "note": "Their final word in the 2024 beef with SOS.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1777087355"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "web-kodak",
+   "slug": "kodak",
+   "title": "KODAK",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "King feat. Seedhe Maut",
+   "date": "2024-07-05",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": null,
+   "appleId": null,
+   "spotifyAlbumId": null,
+   "youtube": "Ecs-foVS74Q",
+   "project": "Monopoly Moves",
+   "tracks": [],
+   "note": null,
+   "sources": [
+    {
+     "label": "ANI via Irish Sun",
+     "url": "https://www.irishsun.com/news/274444754/king-kodak-song-out-now"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1777987316",
+   "slug": "rashtriya-aashiq",
+   "title": "Rashtriya Aashiq",
+   "kind": "feature",
+   "credit": "calm",
+   "artists": "OG Lucifer, Calm & TntBeatz",
+   "date": "2024-08-10",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/67/d0/f367d065-4b42-ddb8-b4f2-bdee0f1cdbf1/8447053241486.jpg/600x600bb.jpg",
+   "appleId": 1777987316,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Rashtriya Aashiq",
+     "artists": "OG Lucifer, Calm & TntBeatz",
+     "durationMs": 163649,
+     "appleTrackId": 1777987319,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/a8/67/7ea8672b-faec-9b52-bd9a-5ec6c19d356f/mzaf_6115750931295187170.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1777987316"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": "DL91 ERA label credit",
+   "project": null
+  },
+  {
+   "id": "am-1762198505",
+   "slug": "shakti",
+   "title": "SHAKTI",
+   "kind": "ep",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2024-08-15",
+   "datePrecision": "day",
+   "label": "DL91 Era",
+   "trackCount": 4,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/54/3b/c5543b7a-68df-43c7-af19-de5bb20480ce/cover.jpg/600x600bb.jpg",
+   "appleId": 1762198505,
+   "spotifyAlbumId": "6Mwca6sXGKb25VkAc1e6X3",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Soyi Nahi",
+     "artists": "Seedhe Maut",
+     "durationMs": 251075,
+     "appleTrackId": 1762198508,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/97/aa/9a97aa67-9337-4151-1a89-3a58c8fb4144/mzaf_8184320598128523146.plus.aac.p.m4a",
+     "youtube": "8YeHPj9Qcw4"
+    },
+    {
+     "n": 2,
+     "title": "Raat Ki Rani",
+     "artists": "Seedhe Maut",
+     "durationMs": 211200,
+     "appleTrackId": 1762198511,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/27/cb/3f27cbca-cea7-e293-8f8e-2bf5e78f1826/mzaf_13016160784496103686.plus.aac.p.m4a",
+     "youtube": "mGwz92koI6o"
+    },
+    {
+     "n": 3,
+     "title": "Naksha",
+     "artists": "Seedhe Maut",
+     "durationMs": 206400,
+     "appleTrackId": 1762198517,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/06/f1/9206f1fd-0d5c-d196-3963-5e2fde21dde2/mzaf_7588534555805981055.plus.aac.p.m4a",
+     "youtube": "0Ge9iUp_OlA"
+    },
+    {
+     "n": 4,
+     "title": "Khush Nahi",
+     "artists": "Seedhe Maut",
+     "durationMs": 194800,
+     "appleTrackId": 1762198880,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/cf/fc/dacffc30-a99c-0a4a-9e1f-5b4694ebf312/mzaf_9504252181919433035.plus.aac.p.m4a",
+     "youtube": "iTqPXtJ6FQs"
+    }
+   ],
+   "note": "Part one of a two-part set inspired by Ramdhari Singh Dinkar's poem 'Shakti Aur Kshama'. 'Raat Ki Rani' appeared in Call of Duty: Modern Warfare 4.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1762198505"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1774046274",
+   "slug": "namuna",
+   "title": "NAMUNA",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2024-10-15",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/58/b9/ed58b984-9466-3e51-18c2-399987ee1791/8447053228302.jpg/600x600bb.jpg",
+   "appleId": 1774046274,
+   "spotifyAlbumId": "6K1datvgOgxZX4IGntd5tu",
+   "youtube": "7VXyW1FQe8E",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "NAMUNA",
+     "artists": "Seedhe Maut",
+     "durationMs": 107535,
+     "appleTrackId": 1774046286,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/b7/88/bab788f4-b844-6e5c-415e-79520a46841c/mzaf_11848850836271758503.plus.aac.p.m4a",
+     "youtube": "7VXyW1FQe8E"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1774046274"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1774080749",
+   "slug": "srk",
+   "title": "SRK",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2024-10-15",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/3a/8b/b73a8bab-d4e2-f663-f1a2-d02cd29d9cb7/8447053228319.jpg/600x600bb.jpg",
+   "appleId": 1774080749,
+   "spotifyAlbumId": "1tpjEK7pmqwqF1OzrMX991",
+   "youtube": "7VXyW1FQe8E",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "SRK",
+     "artists": "Seedhe Maut",
+     "durationMs": 177231,
+     "appleTrackId": 1774080750,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/65/6d/a4656d88-7b8c-0976-d4b4-878a6918af43/mzaf_12479182412150534449.plus.aac.p.m4a",
+     "youtube": "7VXyW1FQe8E"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1774080749"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1774813246",
+   "slug": "ruswai",
+   "title": "Ruswai",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Gunda & Encore ABJ",
+   "date": "2024-11-08",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/48/ec/b448ec6e-c324-4830-41e9-a5ffd5a6d0fd/8447053230237.jpg/600x600bb.jpg",
+   "appleId": 1774813246,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Ruswai",
+     "artists": "Gunda & Encore ABJ",
+     "durationMs": 263390,
+     "appleTrackId": 1774813431,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/7d/b6/cc7db638-170b-44d7-a6f0-fb869ff874d0/mzaf_7554489500193787929.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1774813246"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1779301308",
+   "slug": "seedhe-maut-fire-in-the-booth",
+   "title": "Seedhe Maut: Fire in the Booth",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & Charlie Sloth",
+   "date": "2024-11-13",
+   "datePrecision": "day",
+   "label": "Grimey Limey",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/85/c4/0585c4ec-8657-902a-4573-53ed6c9e27dc/5021732376114.jpg/600x600bb.jpg",
+   "appleId": 1779301308,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [],
+   "note": "Freestyle on Charlie Sloth's 'Fire in the Booth'.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1779301308"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1784665627",
+   "slug": "kshama",
+   "title": "Kshama",
+   "kind": "ep",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2024-12-14",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 8,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/b7/56/e7b75644-d761-43f0-d688-34d8e6ab4b41/8447053264881.jpg/600x600bb.jpg",
+   "appleId": 1784665627,
+   "spotifyAlbumId": "23LRKNGlqMMAZ9yaIHmf2s",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "RED",
+     "artists": "Seedhe Maut & Hisab",
+     "durationMs": 303938,
+     "appleTrackId": 1784665629,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/67/88/aa67885b-d6da-5574-3d3c-05fae0c8a515/mzaf_6043987380579776335.plus.aac.p.m4a",
+     "youtube": "XCIYHCXQoxQ"
+    },
+    {
+     "n": 2,
+     "title": "ICE",
+     "artists": "Seedhe Maut",
+     "durationMs": 159871,
+     "appleTrackId": 1784665631,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/47/51/9c4751c1-ae8e-586c-82fc-0814d9082e58/mzaf_15049612153740362750.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 3,
+     "title": "Gourmet Shit! (feat. Raftaar)",
+     "artists": "Seedhe Maut",
+     "durationMs": 210857,
+     "appleTrackId": 1784665632,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/09/48/7809488f-bd12-0d96-c25c-008da7982c11/mzaf_301236328910366580.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 4,
+     "title": "Moon Comes Up (feat. Badshah)",
+     "artists": "Seedhe Maut",
+     "durationMs": 300000,
+     "appleTrackId": 1784665636,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/d8/bb/97d8bb28-70bd-25c8-5af7-cb7694f0bf36/mzaf_2450125503874352527.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 5,
+     "title": "Round 3",
+     "artists": "Seedhe Maut",
+     "durationMs": 177240,
+     "appleTrackId": 1784665638,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/d9/2f/2fd92f63-e5c7-4b30-508b-91db56f9fcd3/mzaf_5985198276195695176.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 6,
+     "title": "Naraaz",
+     "artists": "Seedhe Maut",
+     "durationMs": 236883,
+     "appleTrackId": 1784666001,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/71/b5/fb71b53a-2ee3-de21-477a-2bca2ffe4899/mzaf_14455677568660124050.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 7,
+     "title": "Brahamachari (feat. GhAatak & Raga)",
+     "artists": "Seedhe Maut",
+     "durationMs": 214154,
+     "appleTrackId": 1784666006,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/33/17/be3317f5-0210-47a5-3dc7-5eace80f8098/mzaf_96700802316852993.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 8,
+     "title": "Shakti Aur Kshama",
+     "artists": "Seedhe Maut",
+     "durationMs": 255255,
+     "appleTrackId": 1784666007,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/6f/8c/976f8c28-2376-6278-5b72-76bd8fed4c0f/mzaf_17451559769018377267.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": "Part two of the Dinkar-inspired pair, on their own label DL91 Era.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1784665627"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1788298245",
+   "slug": "caramel-tax",
+   "title": "Caramel Tax",
+   "kind": "feature",
+   "credit": "calm",
+   "artists": "Dizlaw, Calm & Bhaktaaa",
+   "date": "2025-01-05",
+   "datePrecision": "day",
+   "label": "Azadi Records",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/7e/7b/847e7b5f-fcc6-eea1-ffed-71b79a3d9813/8447053273869.jpg/600x600bb.jpg",
+   "appleId": 1788298245,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Caramel Tax",
+     "artists": "Dizlaw, Calm & Bhaktaaa",
+     "durationMs": 197538,
+     "appleTrackId": 1788298247,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/12/c8/7912c8a2-9438-9aef-490c-c11a6a9312e9/mzaf_366914748751050705.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1788298245"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": "Azadi Records label credit",
+   "project": null
+  },
+  {
+   "id": "web-bhundfaad",
+   "slug": "bhundfaad",
+   "title": "Bhundfaad",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Rawal feat. Seedhe Maut",
+   "date": "2025-05-07",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": null,
+   "appleId": null,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Sherdil",
+   "tracks": [],
+   "note": null,
+   "sources": [
+    {
+     "label": "YouTube (TuneCore)",
+     "url": "https://www.youtube.com/watch?v=9UYgPqSN1yM"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1812501205",
+   "slug": "pancake",
+   "title": "Pancake",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut, Hurricane & DL91 Era",
+   "date": "2025-05-09",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/e4/dc/d4e4dce1-6cb6-7199-e10c-3046fc98d938/199350545917.jpg/600x600bb.jpg",
+   "appleId": 1812501205,
+   "spotifyAlbumId": "2mmXvoE2o9oyKktHfsR6ap",
+   "youtube": "H6H39VUGYYw",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Pancake",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 162462,
+     "appleTrackId": 1812501209,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/e7/90/41e790d0-a1c4-6ca7-66c2-a906cffcceb1/mzaf_13350082537372080407.plus.aac.p.m4a",
+     "youtube": "H6H39VUGYYw"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1812501205"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1812504728",
+   "slug": "dl91-fm",
+   "title": "DL91 FM",
+   "kind": "compilation",
+   "credit": "duo",
+   "artists": "Seedhe Maut, Hurricane & DL91 Era",
+   "date": "2025-05-15",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 30,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/14/c3/fe14c33d-0a5d-fe17-6a20-c4ff16df98fa/199350493379.jpg/600x600bb.jpg",
+   "appleId": 1812504728,
+   "spotifyAlbumId": "2Jc0evKv7asNZMx32rQHrF",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Capital Rap (feat. Lil Bhavi)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 237135,
+     "appleTrackId": 1812504902,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/0d/47/050d4755-9022-0f7c-5ecd-b3da7a233b18/mzaf_15419842678501383418.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 2,
+     "title": "MP3",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 171360,
+     "appleTrackId": 1812505042,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/91/f1/3491f1c2-5225-a64a-5ae9-9e1c3a92d79e/mzaf_17970364261094186390.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 3,
+     "title": "KTMN",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 156098,
+     "appleTrackId": 1812505053,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/1a/8c/fe1a8ce1-c378-5140-e777-4fc134bc2aa2/mzaf_381327392310255584.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 4,
+     "title": "Maar Kaat (feat. Lil Bhavi)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 64390,
+     "appleTrackId": 1812505060,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/fd/02/e1fd022f-01de-96a1-db78-5a501a9ef4d4/mzaf_12334106280677586741.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 5,
+     "title": "Kilas (feat. Encore ABJ & OG Lucifer)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 206400,
+     "appleTrackId": 1812505341,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/6c/af/f76caf2a-0922-8781-fe26-4266dcc22173/mzaf_9171836306744749377.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 6,
+     "title": "Aadat (feat. Ab 17)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 204829,
+     "appleTrackId": 1812505352,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/73/b7/7773b7bf-0534-657c-e1e7-7f159028dbbb/mzaf_18104330452044820282.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 7,
+     "title": "Banda Down (feat. Bhaskar & Ab 17)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 217359,
+     "appleTrackId": 1812505610,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/68/48/3f684866-9069-f6f9-1802-97de111cddd1/mzaf_13975140560174407573.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 8,
+     "title": "Madira",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 169846,
+     "appleTrackId": 1812505632,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/6b/24/a46b2484-58cc-efea-3a59-ffefc2367e23/mzaf_10391599885899065600.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 9,
+     "title": "El Matador (feat. Ghaatak)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 217600,
+     "appleTrackId": 1812505730,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/2b/9d/d32b9da7-e238-f04c-3ac8-ef51562bfc6d/mzaf_14033866043854523896.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 10,
+     "title": "Pickup (feat. OG Lucifer)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 164575,
+     "appleTrackId": 1812505750,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/ef/ff/37efff21-983d-13cc-563a-44d01cf844e8/mzaf_12440936771997779715.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 11,
+     "title": "Bas Jhut",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 209109,
+     "appleTrackId": 1812505754,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/1f/e3/3c1fe38f-d6f9-c913-de2a-b9b1e5b6eeed/mzaf_16042228569066098672.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 12,
+     "title": "Rahat",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 199710,
+     "appleTrackId": 1812505979,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/20/d2/8320d28c-a560-daa5-91ce-a6eb058634bc/mzaf_14240519577544408445.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 13,
+     "title": "Wajah (feat. Calm, OG Lucifer & Lil Bhavi)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 148732,
+     "appleTrackId": 1812505988,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/1a/30/e51a30b6-75eb-0123-dd4c-3836e1f4e0eb/mzaf_3152385677568670315.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 14,
+     "title": "Akela (feat. Ghaatak)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 301714,
+     "appleTrackId": 1812506122,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/7d/00/df7d0026-8605-0408-a1e4-7584ce010180/mzaf_3682084429720028626.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 15,
+     "title": "DL91 FM (feat. OG Lucifer & Ghaatak)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 255978,
+     "appleTrackId": 1812506146,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/3e/01/eb3e0198-8400-d569-8a9d-7db06eb12430/mzaf_8718864366908461484.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 16,
+     "title": "Bechara",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 194000,
+     "appleTrackId": 1812506410,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/d7/89/1bd78925-f0d2-e01f-e680-5719e517f7f1/mzaf_7081901380626403746.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 17,
+     "title": "Sike (feat. Ab 17 & OG Lucifer)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 256000,
+     "appleTrackId": 1812506579,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/cc/95/c6cc95c3-9fb7-286f-3524-6dafc60dc1ee/mzaf_12675912113351049025.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 18,
+     "title": "Barsaat (feat. Calm, Bhaskar, Ab 17 & OG Lucifer)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 271858,
+     "appleTrackId": 1812506665,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/a2/f6/9ca2f62e-9839-3c38-7a6c-90e889737a87/mzaf_7471119954190059939.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 19,
+     "title": "Guldasta",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 192000,
+     "appleTrackId": 1812506683,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/0d/60/000d60dc-a668-b225-1042-1a9e54a1ee57/mzaf_18150351696803396164.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 20,
+     "title": "Pancake",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 162462,
+     "appleTrackId": 1812506977,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/fc/08/56fc089e-6739-e99a-4d8b-d46f25c0917b/mzaf_2835735561038852276.plus.aac.p.m4a",
+     "youtube": "H6H39VUGYYw"
+    },
+    {
+     "n": 21,
+     "title": "Video Games",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 218667,
+     "appleTrackId": 1812506985,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/be/b5/97beb5a9-d366-80ac-a28f-9ffcb754d1c4/mzaf_1454393929996513797.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 22,
+     "title": "Mud (feat. Calm, OG Lucifer & Bhaskar)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 182278,
+     "appleTrackId": 1812507220,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/1e/c1/df1ec179-2bc0-7c87-b0a4-f5aee1ab7043/mzaf_5898030079958386611.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 23,
+     "title": "Abaad (feat. Encore ABJ & Ghaatak)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 230481,
+     "appleTrackId": 1812507310,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/14/aa/6814aa46-f2dc-4ce9-dd43-cf38171f8003/mzaf_11017630231544788072.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 24,
+     "title": "Dil Se (feat. Ab 17)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 245333,
+     "appleTrackId": 1812507450,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/f2/1c/7df21c14-d334-9a62-0964-dbd36c4fa4ef/mzaf_3375171762860356480.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 25,
+     "title": "Dhoke (feat. Lil Bhavi & Bhaskar)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 282715,
+     "appleTrackId": 1812507466,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/b3/44/9eb344a3-2c68-5d54-3473-dc07d6c118b0/mzaf_17274958330138283896.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 26,
+     "title": "Bin Tere (feat. Encore ABJ & Bhaskar)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 227556,
+     "appleTrackId": 1812507653,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/c7/7b/86c77b5e-2089-8e4a-76d2-868295f42090/mzaf_4332882945599700052.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 27,
+     "title": "CD (feat. OG Lucifer, Lil Bhavi, Bhaskar, Ab 17 & Ghaatak)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 155785,
+     "appleTrackId": 1812507678,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/81/87/d8818777-a7ba-6937-a0bf-ff6a7078a4dc/mzaf_17031697168895550184.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 28,
+     "title": "Cha Chi (feat. Calm, Ab 17, Bhaskar & OG Lucifer)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 155429,
+     "appleTrackId": 1812507876,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/74/1f/84741f03-6219-61ad-68ea-a460069fc37b/mzaf_12035609884963703617.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 29,
+     "title": "Addict",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 180027,
+     "appleTrackId": 1812508011,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/b1/cf/2bb1cfca-8377-ed58-4b73-38d4a2c902cc/mzaf_377160613020361792.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 30,
+     "title": "Kehne Do (feat. Bhaskar & Lil Bhavi)",
+     "artists": "Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 265745,
+     "appleTrackId": 1812508029,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/1c/6a/471c6af3-4fd6-86cd-53b7-06c63a5d80ac/mzaf_10938646899613779911.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": "DL91 Era label compilation, fully produced by Hurricane - their first project without Sez on the Beat.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1812504728"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1814144664",
+   "slug": "sensitive",
+   "title": "Sensitive",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "KR$NA, Seedhe Maut & Hurricane",
+   "date": "2025-05-22",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/bf/21/24bf21b2-7b32-4256-c9dd-67d5a70fee75/199350613517.jpg/600x600bb.jpg",
+   "appleId": 1814144664,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Yours Truly",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Sensitive",
+     "artists": "KR$NA, Seedhe Maut & Hurricane",
+     "durationMs": 224000,
+     "appleTrackId": 1814144664,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/71/42/ad7142aa-b341-01b8-d821-372ac437703d/mzaf_2591844160071880034.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1814144664"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1831345729",
+   "slug": "aai-bo",
+   "title": "Aai Bo",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Ghaatak & Encore ABJ",
+   "date": "2025-08-15",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/d4/fd/ccd4fdfe-672e-b7e0-2525-e9f87fe37fbe/199538459012.jpg/600x600bb.jpg",
+   "appleId": 1831345729,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Aai Bo",
+     "artists": "Ghaatak & Encore ABJ",
+     "durationMs": 156521,
+     "appleTrackId": 1831345732,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/dc/41/0adc41dc-e4ef-9722-5fab-ddca4cceb9ec/mzaf_4215308314285283108.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1831345729"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1834854037",
+   "slug": "top-floor-shiii",
+   "title": "TOP FLOOR SHiii",
+   "kind": "feature",
+   "credit": "calm",
+   "artists": "Yashraj & Calm",
+   "date": "2025-08-29",
+   "datePrecision": "day",
+   "label": "Yashraj",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/05/c3/a705c30a-8214-2eba-89a7-8ebc7e5920cf/25UM1IM23029.rgb.jpg/600x600bb.jpg",
+   "appleId": 1834854037,
+   "spotifyAlbumId": null,
+   "youtube": "bj7uPt0JpBc",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "TOP FLOOR SHiii",
+     "artists": "Yashraj & Calm",
+     "durationMs": 179333,
+     "appleTrackId": 1834854038,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/94/14/0a94141a-cf30-cf7e-8eb2-2a0796938a07/mzaf_13349954669040064583.plus.aac.p.m4a",
+     "youtube": "bj7uPt0JpBc"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1834854037"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": "Official video on Yashraj's channel, shared by seedhe maut fan pages",
+   "project": null
+  },
+  {
+   "id": "am-1838380759",
+   "slug": "neelam-aur-neeli",
+   "title": "Neelam Aur Neeli",
+   "kind": "single",
+   "credit": "encore",
+   "artists": "Encore ABJ, Bhaskar & RiJ",
+   "date": "2025-09-18",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/40/36/844036d2-0b1e-c325-ca2f-34facafaf7bd/199538687613.jpg/600x600bb.jpg",
+   "appleId": 1838380759,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Neelam Aur Neeli",
+     "artists": "Encore ABJ, Bhaskar & RiJ",
+     "durationMs": 264008,
+     "appleTrackId": 1838381103,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/73/b5/5973b589-5be4-363b-097b-3bd3b161da85/mzaf_14192072550717624601.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1838380759"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1842317421",
+   "slug": "mudda",
+   "title": "MUDDA",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "YUNG SAMMY, Seedhe Maut & Wamp",
+   "date": "2025-10-15",
+   "datePrecision": "day",
+   "label": "DESI TRILL MUSIC LLC",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/bc/d2/a7bcd285-3324-b27c-4461-3e68c9a1dc3f/198704756849_Cover.jpg/600x600bb.jpg",
+   "appleId": 1842317421,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "MUDDA",
+     "artists": "YUNG SAMMY, Seedhe Maut & Wamp",
+     "durationMs": 171788,
+     "appleTrackId": 1842317422,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/fa/66/8ffa6622-4300-c721-ce4e-37e5502a1633/mzaf_7403308958769091510.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1842317421"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t1844971446",
+   "slug": "critics",
+   "title": "CRITICS",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Ab 17, Seedhe Maut, Hurricane & DL91 Era",
+   "date": "2025-10-24",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/7b/e2/dc7be2ac-1411-69ba-902c-3c3bd66e573a/199806081259.jpg/600x600bb.jpg",
+   "appleId": 1844971446,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "BAAWE ERA",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "CRITICS",
+     "artists": "Ab 17, Seedhe Maut, Hurricane & DL91 Era",
+     "durationMs": 180833,
+     "appleTrackId": 1844971446,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/ef/37/86ef37b8-0a05-77d9-b925-00c1d52efe8d/mzaf_9660456919275836432.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1844971446"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1858896394",
+   "slug": "handpump",
+   "title": "Handpump",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "UNIYAL",
+   "date": "2025-12-05",
+   "datePrecision": "day",
+   "label": "UNIYAL",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/62/41/aa624141-929c-0a72-4ab4-1e40ffc9c12e/artwork.jpg/600x600bb.jpg",
+   "appleId": 1858896394,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Handpump (feat. Encore ABJ & Soumya Rawat)",
+     "artists": "UNIYAL",
+     "durationMs": 168000,
+     "appleTrackId": 1858896395,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/75/01/3d7501e4-19e4-0c82-64d3-d9b16cc6fbdb/mzaf_5844497178128878760.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1858896394"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1867822848",
+   "slug": "stadium-coupe",
+   "title": "Stadium Coupe",
+   "kind": "feature",
+   "credit": "calm",
+   "artists": "Loose Threads, Umair, Smino & Calm",
+   "date": "2026-01-15",
+   "datePrecision": "day",
+   "label": "Stadium Coupe",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/76/ff/b476ffbf-060c-060f-7eac-7ece2b7e4ebf/961543.jpg/600x600bb.jpg",
+   "appleId": 1867822848,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Stadium Coupe",
+     "artists": "Loose Threads, Umair, Smino & Calm",
+     "durationMs": 177120,
+     "appleTrackId": 1867822849,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/25/d1/9a25d14f-3368-a6e4-3032-9ce805b18178/mzaf_17045387762825119255.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1867822848"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": "Wikipedia (Calm with Smino, prod. Umair)",
+   "project": null
+  },
+  {
+   "id": "am-1877031357",
+   "slug": "so-exotic",
+   "title": "So Exotic",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Bandzo3rd, Seedhe Maut & K28",
+   "date": "2026-02-10",
+   "datePrecision": "day",
+   "label": "Bandzo3rd",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/30/5c/07305ca7-9892-d956-75b6-92f6e95c3639/artwork.jpg/600x600bb.jpg",
+   "appleId": 1877031357,
+   "spotifyAlbumId": "2KOjD7328yPKTZvRaCFODt",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "So Exotic",
+     "artists": "Bandzo3rd, Seedhe Maut & K28",
+     "durationMs": 198393,
+     "appleTrackId": 1877031358,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/ff/42/00ff42c0-b6f1-425e-14e5-a81801dd671b/mzaf_6440479694395846364.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1877031357"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1875343978",
+   "slug": "penthouse-tapes-vol-1",
+   "title": "PentHouse Tapes, Vol. 1",
+   "kind": "project",
+   "credit": "calm",
+   "artists": "Calm & DL91 Era",
+   "date": "2026-02-13",
+   "datePrecision": "day",
+   "label": "DL91 Era",
+   "trackCount": 9,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/ec/11/42ec11fc-ad29-e186-ad9d-c93180f6f2e9/820200195487.jpg/600x600bb.jpg",
+   "appleId": 1875343978,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "KHO KHO",
+     "artists": "Calm, DL91 Era & OG Lucifer",
+     "durationMs": 140800,
+     "appleTrackId": 1875343983,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/62/2e/5c622eab-a5aa-e149-7d4f-fc013cbd8704/mzaf_9184468851183896783.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 2,
+     "title": "BUN MASKA",
+     "artists": "Calm, DL91 Era & Seedhe Maut",
+     "durationMs": 193714,
+     "appleTrackId": 1875344287,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/40/9e/10409e23-e553-1393-fef1-6c316f40236a/mzaf_10394352008778140807.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 3,
+     "title": "RINGTONE",
+     "artists": "Calm, DL91 Era & Bhaskar",
+     "durationMs": 264493,
+     "appleTrackId": 1875344292,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/3b/1a/ff3b1a37-ff6c-ce53-bf2d-280e4ec2f5f9/mzaf_14878964678429510904.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 4,
+     "title": "WATCHU KNOW ABOUT ME",
+     "artists": "Calm, DL91 Era & Ab 17",
+     "durationMs": 237713,
+     "appleTrackId": 1875344299,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/7d/c0/127dc004-6490-caaf-ebe7-3d51eae56811/mzaf_5201546548208333991.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 5,
+     "title": "RELAX",
+     "artists": "Calm, DL91 Era & Ghaatak",
+     "durationMs": 151040,
+     "appleTrackId": 1875344305,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/d3/c8/35d3c8d9-c10c-4d38-1728-1e58b6e7ed79/mzaf_12906536009017465778.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 6,
+     "title": "BAM BAM",
+     "artists": "Calm, DL91 Era & Hurricane",
+     "durationMs": 157714,
+     "appleTrackId": 1875344312,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/5f/21/df5f215b-af1f-5e7a-8e55-c3304bdcb12f/mzaf_497103982089327277.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 7,
+     "title": "ROOTS",
+     "artists": "Calm, DL91 Era, Lil Bhavi, Hurricane & Seedhe Maut",
+     "durationMs": 207639,
+     "appleTrackId": 1875344499,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/ec/c1/0aecc14b-ca81-e37e-91b0-415a2f8c96d9/mzaf_5890143555680430160.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 8,
+     "title": "PISHA",
+     "artists": "Calm, DL91 Era, Seedhe Maut, Ab 17 & OG Lucifer",
+     "durationMs": 185745,
+     "appleTrackId": 1875344507,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/ee/5f/acee5fc6-fe6b-a7f8-52d7-afe64489dc44/mzaf_8229366660339802855.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 9,
+     "title": "RED CUP",
+     "artists": "Calm, DL91 Era & Seedhe Maut",
+     "durationMs": 176640,
+     "appleTrackId": 1875344516,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/0c/a2/140ca27f-7669-b7f7-3b1a-46c702937777/mzaf_4605806996707731429.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1875343978"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": "DL91 Era label credit",
+   "project": null
+  },
+  {
+   "id": "am-t1880097638",
+   "slug": "chaand-tu-jo-dekh-le",
+   "title": "Chaand (Tu Jo Dekh Le)",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Chaar Diwaari & Encore ABJ",
+   "date": "2026-02-26",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/0d/a3/7a0da341-8769-4b81-b3d5-a85a5f630929/26UMGIM21264.rgb.jpg/600x600bb.jpg",
+   "appleId": 1880097638,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Parvana - EP",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Chaand (Tu Jo Dekh Le)",
+     "artists": "Chaar Diwaari & Encore ABJ",
+     "durationMs": 405793,
+     "appleTrackId": 1880097638,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/a1/6a/f1a16ab7-e9ae-6cd0-4e6c-4a10c7947815/mzaf_12570193681759492547.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/1880097638"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1880407707",
+   "slug": "holi-jam-2026-coke-studio-bharat",
+   "title": "Holi Jam 2026 | Coke Studio Bharat",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Vishal Mishra, Seedhe Maut, Mahan & Maithili Thakur",
+   "date": "2026-02-26",
+   "datePrecision": "day",
+   "label": "Universal Music India Pvt. Ltd.",
+   "trackCount": 4,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/60/24/32602422-af86-1133-4be6-96880271517b/26UMGIM23644.rgb.jpg/600x600bb.jpg",
+   "appleId": 1880407707,
+   "spotifyAlbumId": "6DpKmnmqwgWwtRo2tgjx7L",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Holi Aayi Re | Coke Studio Bharat",
+     "artists": "Vishal Mishra, Malini Awasthi & Prateeksha Srivastava",
+     "durationMs": 328182,
+     "appleTrackId": 1880407804,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/79/e7/d479e74f-3964-a155-7d3f-e5589b58920e/mzaf_4313178159619798211.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 2,
+     "title": "Holi Re Rasiya (feat. Ravi Kishan, Amaan Ali Bangash & Ayaan Ali Bangash)",
+     "artists": "Mahan, Maithili Thakur & Seedhe Maut",
+     "durationMs": 223882,
+     "appleTrackId": 1880407809,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/67/bb/0c67bbe9-4a8c-0608-ca0d-a08dba45b017/mzaf_16438081062109540155.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 3,
+     "title": "Holi Jam - Boh!B | Coke Studio Bharat (feat. Malini Awasthi, Mahan, Amaan Ali Bangash, Ayaan Ali Bangash, Ravi Kishan & Prateeksha Srivastava)",
+     "artists": "bohb, Vishal Mishra, Seedhe Maut & Maithili Thakur",
+     "durationMs": 90172,
+     "appleTrackId": 1880407814,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/86/ec/b786ec59-b26c-3cc3-64a7-461bd8b21e79/mzaf_15480092876990747553.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 4,
+     "title": "Holi Jam - Sukhbir | Coke Studio Bharat",
+     "artists": "Sukhbir Singh Bhatia, Vishal Mishra, Malini Awasthi & Prateeksha Srivastava",
+     "durationMs": 43071,
+     "appleTrackId": 1880407816,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/5e/ef/c15eefcc-fa86-a0ec-572b-9aeee614ba34/mzaf_15264937150432895391.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1880407707"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1883166159",
+   "slug": "ee",
+   "title": "EE",
+   "kind": "project",
+   "credit": "encore",
+   "artists": "Encore ABJ & DL91 Era",
+   "date": "2026-03-15",
+   "datePrecision": "day",
+   "label": "DL91 Era",
+   "trackCount": 7,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/20/62/4020625f-f991-bfa2-14f9-1851b0f40422/820200643995.jpg/600x600bb.jpg",
+   "appleId": 1883166159,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "ALL CAPS",
+     "artists": "Encore ABJ & DL91 Era",
+     "durationMs": 118055,
+     "appleTrackId": 1883166168,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/00/70/5100706c-249b-fa67-1799-b1359b35da64/mzaf_16778845220375815042.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 2,
+     "title": "Neelam Aur Neeli",
+     "artists": "Encore ABJ, Bhaskar & RiJ",
+     "durationMs": 264008,
+     "appleTrackId": 1883166444,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/98/2c/66982c34-758a-d705-0a21-d49864989dc0/mzaf_9157603707030605667.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 3,
+     "title": "Elevator Music",
+     "artists": "Encore ABJ & DL91 Era",
+     "durationMs": 201179,
+     "appleTrackId": 1883166448,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/32/5c/0f325c84-6934-00d7-1582-3f505d22d57c/mzaf_14016763208157350143.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 4,
+     "title": "Kya Mai Yaha",
+     "artists": "Encore ABJ & DL91 Era",
+     "durationMs": 225231,
+     "appleTrackId": 1883166452,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/af/2c/56af2ce5-703f-048b-e104-d21c9737f67c/mzaf_5246987206920539056.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 5,
+     "title": "Masti",
+     "artists": "Encore ABJ & DL91 Era",
+     "durationMs": 177231,
+     "appleTrackId": 1883166457,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/38/15/b0381570-d446-2b33-3469-0ebe4fdec783/mzaf_6257929226640026563.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 6,
+     "title": "Dilli Ka Driver(skit)",
+     "artists": "Encore ABJ & DL91 Era",
+     "durationMs": 59077,
+     "appleTrackId": 1883166462,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/5e/ad/a65ead0a-7c6b-e517-ff41-2627be41ed99/mzaf_16086667518324118333.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 7,
+     "title": "Crash Out",
+     "artists": "Encore ABJ & DL91 Era",
+     "durationMs": 164308,
+     "appleTrackId": 1883166467,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/e9/dc/4ee9dc5b-0c52-7bd8-8796-8fa543a45983/mzaf_18156559431373868646.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1883166159"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-1890378918",
+   "slug": "boombaya-calm-remix",
+   "title": "BOOMBAYA CALM (Remix)",
+   "kind": "feature",
+   "credit": "calm",
+   "artists": "Bhaskar, RiJ & Calm",
+   "date": "2026-04-20",
+   "datePrecision": "day",
+   "label": "DL91 Era",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/df/15/90df15f9-94b3-3514-817f-4a80e8a46412/820200902986.jpg/600x600bb.jpg",
+   "appleId": 1890378918,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "BOOMBAYA CALM (Remix)",
+     "artists": "Bhaskar, RiJ & Calm",
+     "durationMs": 138261,
+     "appleTrackId": 1890378919,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/3c/7f/c43c7f9d-40d6-a0c7-cbb3-626aea4beb7f/mzaf_168277629488962303.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/1890378918"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": "DL91 Era label credit",
+   "project": null
+  },
+  {
+   "id": "am-6775506055",
+   "slug": "diamond-khapeetar-encore-abj-remix",
+   "title": "Diamond Khapeetar (Encore ABJ Remix)",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Ab 17, Lil Bhavi, Encore ABJ & Premium",
+   "date": "2026-06-05",
+   "datePrecision": "day",
+   "label": "DL91 Era",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/c5/f1/31c5f112-c36f-f8cd-5d39-6562494c2f2f/820233427050.jpg/600x600bb.jpg",
+   "appleId": 6775506055,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Diamond Khapeetar (Encore ABJ Remix)",
+     "artists": "Ab 17, Lil Bhavi, Encore ABJ & Premium",
+     "durationMs": 159851,
+     "appleTrackId": 6775506060,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/b4/ad/45b4ad26-9526-ae23-627d-521d3403f684/mzaf_1861400827806413762.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/6775506055"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-6785798584",
+   "slug": "sangeet",
+   "title": "Sangeet",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Albela & Encore ABJ",
+   "date": "2026-07-09",
+   "datePrecision": "day",
+   "label": "Albela",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/b5/2d/e7b52d25-6cad-aae7-e970-a98681e21882/8909633253611.jpg/600x600bb.jpg",
+   "appleId": 6785798584,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Sangeet",
+     "artists": "Albela & Encore ABJ",
+     "durationMs": 260687,
+     "appleTrackId": 6785798585,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/8b/fa/ff8bfa6e-a8ec-1793-2298-fce69d99a434/mzaf_5537355897125273830.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/6785798584"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t6789557980",
+   "slug": "bazaar-feat-seedhe-maut",
+   "title": "Bazaar",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Bharat Chauhan",
+   "date": "2026-07-21",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/fa/3d/8afa3d84-adef-7f06-f107-5a0f2bb57367/820233974769.jpg/600x600bb.jpg",
+   "appleId": 6789557980,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "Uns",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Bazaar (feat. Seedhe Maut)",
+     "artists": "Bharat Chauhan",
+     "durationMs": 304583,
+     "appleTrackId": 6789557980,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/61/31/766131fb-709f-c209-ac7e-27573052e03a/mzaf_18224899631094819399.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/6789557980"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-6796275116",
+   "slug": "dilli-jale-roz",
+   "title": "Dilli Jale Roz",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut",
+   "date": "2026-07-30",
+   "datePrecision": "day",
+   "label": "DL91 ERA",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/17/f6/ca17f6be-b117-17c5-5a75-c46f1f46f046/885288155235.jpg/600x600bb.jpg",
+   "appleId": 6796275116,
+   "spotifyAlbumId": "3FzWKppBmLzshgog1m0R5d",
+   "youtube": "iX3-YZb1-S0",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Dilli Jale Roz",
+     "artists": "Seedhe Maut",
+     "durationMs": 240004,
+     "appleTrackId": 6796275121,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/de/0f/eade0fc6-3ae9-574a-0939-46d89e43f348/mzaf_8660100046174678290.plus.aac.p.m4a",
+     "youtube": "iX3-YZb1-S0"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/6796275116"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-6803473297",
+   "slug": "hot-wheels",
+   "title": "Hot Wheels",
+   "kind": "feature",
+   "credit": "calm",
+   "artists": "Pancham, Suraj Iyer, Prissha & Calm",
+   "date": "2026-09-11",
+   "datePrecision": "day",
+   "label": "Pancham & Suraj Iyer",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/e9/96/30e99626-08be-bfe0-651f-39b2f80eed1a/885288272963.jpg/600x600bb.jpg",
+   "appleId": 6803473297,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Hot Wheels",
+     "artists": "Pancham, Suraj Iyer, Prissha & Calm",
+     "durationMs": 146000,
+     "appleTrackId": 6803473456,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/99/20/c89920cf-05dc-92e6-8de3-46613f47c3b4/mzaf_1146937696279405766.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/6803473297"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": "r/seedhemautnation release post",
+   "project": null
+  },
+  {
+   "id": "am-t6809402412",
+   "slug": "kuch-mat-kar",
+   "title": "Kuch Mat Kar",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Raga, Seedhe Maut & Hashbass",
+   "date": "2026-09-11",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/c4/77/19c477f1-c81c-d98e-3751-3390bbef4cb6/26UM1IM14898.rgb.jpg/600x600bb.jpg",
+   "appleId": 6809402412,
+   "spotifyAlbumId": null,
+   "youtube": "5HuiDJeSjvw",
+   "project": "NO FORMULA",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Kuch Mat Kar",
+     "artists": "Raga, Seedhe Maut & Hashbass",
+     "durationMs": 225882,
+     "appleTrackId": 6809402412,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/16/00/c51600b1-bb8b-6b39-d341-498805b4768d/mzaf_15523730936413764518.plus.aac.p.m4a",
+     "youtube": "5HuiDJeSjvw"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/6809402412"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t6809402679",
+   "slug": "untitled",
+   "title": "Untitled",
+   "kind": "feature",
+   "credit": "duo",
+   "artists": "Raga, Seedhe Maut & Hurricane",
+   "date": "2026-09-11",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/c4/77/19c477f1-c81c-d98e-3751-3390bbef4cb6/26UM1IM14898.rgb.jpg/600x600bb.jpg",
+   "appleId": 6809402679,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "NO FORMULA",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Untitled",
+     "artists": "Raga, Seedhe Maut & Hurricane",
+     "durationMs": 232920,
+     "appleTrackId": 6809402679,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/ff/53/68ff53f1-b78c-424a-b8a8-c7d71129ce85/mzaf_13845659080415798931.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/6809402679"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t6818165592",
+   "slug": "ipod-shuffle",
+   "title": "Ipod Shuffle",
+   "kind": "feature",
+   "credit": "encore",
+   "artists": "Hurricane, DL91 Era & Encore ABJ",
+   "date": "2026-10-09",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/d1/f9/aad1f9fb-6516-c9e6-55c7-810c83743254/885288709803.jpg/600x600bb.jpg",
+   "appleId": 6818165592,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "::distortion::",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Ipod Shuffle",
+     "artists": "Hurricane, DL91 Era & Encore ABJ",
+     "durationMs": 135577,
+     "appleTrackId": 6818165592,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/8a/89/678a898f-2f1d-e4c4-f181-1221dd947bb7/mzaf_10413590979895412453.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/6818165592"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-t6818165595",
+   "slug": "dhundh-rozzz",
+   "title": "dhundh(rozzz)",
+   "kind": "feature",
+   "credit": "calm",
+   "artists": "Hurricane, DL91 Era & Calm",
+   "date": "2026-10-09",
+   "datePrecision": "day",
+   "label": null,
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/d1/f9/aad1f9fb-6516-c9e6-55c7-810c83743254/885288709803.jpg/600x600bb.jpg",
+   "appleId": 6818165595,
+   "spotifyAlbumId": null,
+   "youtube": null,
+   "project": "::distortion::",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "dhundh(rozzz)",
+     "artists": "Hurricane, DL91 Era & Calm",
+     "durationMs": 146077,
+     "appleTrackId": 6818165595,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/7f/77/ea7f7789-7635-9635-e209-1275bf42552a/mzaf_13100764680063250638.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/song/6818165595"
+    }
+   ],
+   "verified": true,
+   "confirmedBy": "Hurricane & DL91 Era credit"
+  },
+  {
+   "id": "am-6825203053",
+   "slug": "buzz",
+   "title": "BUZZ",
+   "kind": "single",
+   "credit": "duo",
+   "artists": "Seedhe Maut & KR$NA",
+   "date": "2026-10-23",
+   "datePrecision": "day",
+   "label": "Mass Appeal",
+   "trackCount": 1,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/46/c9/ca46c9f1-32c6-d520-5378-5240ee20e8f5/711641076612.jpg/600x600bb.jpg",
+   "appleId": 6825203053,
+   "spotifyAlbumId": "61d0GtFnxIqydnix725xDL",
+   "youtube": "EtRDi6HhCfg",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "BUZZ",
+     "artists": "Seedhe Maut & KR$NA",
+     "durationMs": 225231,
+     "appleTrackId": 6825203336,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/1b/8d/9e1b8d18-1697-06dd-1890-47f923172f56/mzaf_14715835798678139823.plus.aac.p.m4a",
+     "youtube": "EtRDi6HhCfg"
+    }
+   ],
+   "note": null,
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/6825203053"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  },
+  {
+   "id": "am-6832975155",
+   "slug": "don-t-try-this-at-home",
+   "title": "Don't Try This At Home",
+   "kind": "ep",
+   "credit": "duo",
+   "artists": "KR$NA & Seedhe Maut",
+   "date": "2026-11-20",
+   "datePrecision": "day",
+   "label": "Mass Appeal",
+   "trackCount": 6,
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/7a/25/267a2572-0db1-bd70-e522-5a99eb937d6c/711641210054.jpg/600x600bb.jpg",
+   "appleId": 6832975155,
+   "spotifyAlbumId": "6gw6WWZBRNIwdhIX7xqKpW",
+   "youtube": null,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "BUZZ",
+     "artists": "Seedhe Maut & KR$NA",
+     "durationMs": 225231,
+     "appleTrackId": 6832975462,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/be/bb/e2bebb55-0e72-6d58-0c52-c7d538591876/mzaf_4482162525392955926.plus.aac.p.m4a",
+     "youtube": "EtRDi6HhCfg"
+    },
+    {
+     "n": 2,
+     "title": "Mujhe Nahi Chahiye",
+     "artists": "Seedhe Maut & KR$NA",
+     "durationMs": 281700,
+     "appleTrackId": 6832975466,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/6a/65/126a6584-ffb7-4445-0ad0-a212805c2833/mzaf_5520387189850341106.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 3,
+     "title": "Late / Latte (Skit)",
+     "artists": "Seedhe Maut & KR$NA",
+     "durationMs": 62736,
+     "appleTrackId": 6832975471,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/e0/91/76e09162-ea9d-1a1d-dc86-ee802391e699/mzaf_11393624550364975626.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 4,
+     "title": "Please",
+     "artists": "KR$NA & Seedhe Maut",
+     "durationMs": 232615,
+     "appleTrackId": 6832975478,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/83/57/3883571b-63da-1ebe-c41a-972f28c55534/mzaf_10000119842918656736.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 5,
+     "title": "Wait For A While",
+     "artists": "Seedhe Maut & KR$NA",
+     "durationMs": 180000,
+     "appleTrackId": 6832975482,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/82/99/508299f9-0950-55f0-e721-ebfafcdfe0ba/mzaf_4139897719351990653.plus.aac.p.m4a",
+     "youtube": null
+    },
+    {
+     "n": 6,
+     "title": "Fillet Mignion",
+     "artists": "KR$NA, Seedhe Maut & Raftaar",
+     "durationMs": 296075,
+     "appleTrackId": 6832975485,
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/ce/b3/5eceb328-02c4-9759-fd3a-2a2c01057ede/mzaf_14216685972288437828.plus.aac.p.m4a",
+     "youtube": null
+    }
+   ],
+   "note": "Joint EP with KR$NA via Mass Appeal India, Kalamkaar and DL91.",
+   "sources": [
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/in/album/6832975155"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"
+    }
+   ],
+   "verified": true,
+   "project": null,
+   "confirmedBy": null
+  }
+ ],
+ "videos": [
+  {
+   "id": "tFPTglGQe-0",
+   "title": "SMX | 10 Years of Seedhe Maut",
+   "kind": "documentary",
+   "year": 2025
+  },
+  {
+   "id": "mSkIMP-uOOs",
+   "title": "DL91 FM - Full Mixtape (Visualiser)",
+   "kind": "visualiser",
+   "year": 2025,
+   "release": "dl91-fm"
+  },
+  {
+   "id": "EbX00r6yI5o",
+   "title": "Lunch Break - Full Mixtape (Visualiser)",
+   "kind": "visualiser",
+   "year": 2023,
+   "release": "lunch-break"
+  },
+  {
+   "id": "4nJ0T5bV3Yg",
+   "title": "Lunch Break India Tour Begins!",
+   "kind": "tour",
+   "year": 2024
+  },
+  {
+   "id": "enNaUd1SZkg",
+   "title": "Stadium Main Bhussi Bhardi, Ab Lunch Break Ki Ghanti!",
+   "kind": "promo",
+   "year": 2023
+  },
+  {
+   "id": "NmdEsHzO-5M",
+   "title": "Lunch Break Coming Soon",
+   "kind": "promo",
+   "year": 2023
+  },
+  {
+   "id": "m2nyvn7sShI",
+   "title": "Nayaab.World Philum",
+   "kind": "film",
+   "year": 2022,
+   "release": "nayaab"
+  },
+  {
+   "id": "3rEK6Ay7njg",
+   "title": "The Making of Nayaab: Podcast",
+   "kind": "documentary",
+   "year": 2022,
+   "release": "nayaab"
+  },
+  {
+   "id": "2nR70Ej0Rk4",
+   "title": "Seedhe Maut × NH7 Weekender 2022",
+   "kind": "live",
+   "year": 2022
+  },
+  {
+   "id": "k4ghKNF8xOo",
+   "title": "'न Tour' - Episode 1",
+   "kind": "tour",
+   "year": 2021
+  },
+  {
+   "id": "vl9GCY_aiyU",
+   "title": "'न Tour' - Episode 2",
+   "kind": "tour",
+   "year": 2021
+  }
+ ]
+}
