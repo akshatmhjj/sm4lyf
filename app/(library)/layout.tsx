@@ -3,11 +3,13 @@ import { SiteNav } from "@/components/ui/SiteNav";
 
 const FOOTER_LINKS = [
   { href: "/", label: "Story" },
+  { href: "/start", label: "Start here" },
   { href: "/universe", label: "Universe" },
   { href: "/music", label: "Music" },
   { href: "/albums", label: "Albums" },
   { href: "/features", label: "Features" },
   { href: "/artists", label: "Duo" },
+  { href: "/tour", label: "Tour" },
   { href: "/merch", label: "Merch" },
   { href: "/about", label: "About" },
 ];
@@ -32,7 +34,7 @@ export default function LibraryLayout({ children }: LayoutProps<"/">) {
             ))}
           </ul>
         </nav>
-        <span className="text-[var(--fg)]">THE NATION STATION ⚔️</span> — A FAN-BUILT TRIBUTE. NOT AFFILIATED WITH SEEDHE MAUT, AZADI RECORDS OR DL91 ERA. AUDIO IS OFFICIAL EMBEDS AND 30-SECOND
+        <span className="text-[var(--fg)]">SEEDHE MADE ⚔️</span> - A FAN-BUILT TRIBUTE. NOT AFFILIATED WITH SEEDHE MAUT, AZADI RECORDS OR DL91 ERA. AUDIO IS OFFICIAL EMBEDS AND 30-SECOND
         PREVIEWS ONLY.
       </footer>
     </>

@@ -1,12 +1,7 @@
 "use client";
 
-import Lenis from "lenis";
-import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
-
-gsap.registerPlugin(ScrollTrigger);
 
 /** Routes that get Lenis smooth scroll: only the cinematic intro, whose pinned GSAP chapters are tuned for it. */
 const SMOOTH = new Set(["/"]);
@@ -37,17 +32,28 @@ export function SmoothScroll({ children }: { children: React.ReactNode }) {
     if (!location.hash) window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   }, [path]);
 
+  // Lenis and GSAP are loaded only when the intro needs them, so other pages never download them.
   useEffect(() => {
     if (!SMOOTH.has(path)) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const lenis = new Lenis({ lerp: 0.09, wheelMultiplier: 1 });
-    lenis.on("scroll", ScrollTrigger.update);
-    const raf = (time: number) => lenis.raf(time * 1000);
-    gsap.ticker.add(raf);
-    gsap.ticker.lagSmoothing(0);
+    let cleanup: (() => void) | undefined;
+    let cancelled = false;
+    Promise.all([import("lenis"), import("gsap"), import("gsap/ScrollTrigger")]).then(([{ default: Lenis }, { gsap }, { ScrollTrigger }]) => {
+      if (cancelled) return;
+      gsap.registerPlugin(ScrollTrigger);
+      const lenis = new Lenis({ lerp: 0.09, wheelMultiplier: 1 });
+      lenis.on("scroll", ScrollTrigger.update);
+      const raf = (time: number) => lenis.raf(time * 1000);
+      gsap.ticker.add(raf);
+      gsap.ticker.lagSmoothing(0);
+      cleanup = () => {
+        gsap.ticker.remove(raf);
+        lenis.destroy();
+      };
+    });
     return () => {
-      gsap.ticker.remove(raf);
-      lenis.destroy();
+      cancelled = true;
+      cleanup?.();
     };
   }, [path]);
 

@@ -20,7 +20,7 @@ export default function MerchPage() {
           official store and you buy straight from them.
         </p>
         <p className="mt-3 font-mono text-[10px] tracking-[0.2em] text-[var(--muted)]">
-          {merch.length} PIECES · PRICES AND STOCK AS LISTED ON {LISTED_ON.toUpperCase()} — CHECK{" "}
+          {merch.length} PIECES · PRICES AND STOCK AS LISTED ON {LISTED_ON.toUpperCase()} - CHECK{" "}
           <a href={STORE} target="_blank" rel="noopener noreferrer" className="text-[var(--fg)] underline-offset-4 hover:underline">
             MAAL.SEEDHEMAUT.COM ↗
           </a>{" "}

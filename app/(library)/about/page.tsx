@@ -9,11 +9,11 @@ import { merch, STORE } from "@/content/merch";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "What The Nation Station is: a fan-made home for seedhe maut and the SM Nation — why it exists, where it all comes from, and who made the photos.",
-  openGraph: { images: [duoPhoto.src] },
+  description: "What Seedhe Made is: a fan-made home for seedhe maut and the SM Nation - why it exists, where it all comes from, and who made the photos.",
 };
 
 const SECTIONS = [
+  { href: "/start", label: "Where to start", note: "Five songs from every era" },
   { href: "/", label: "The story", note: "Scroll it like a short film" },
   { href: "/universe", label: "The map", note: "Every release on one timeline" },
   { href: "/music", label: "Every song", count: songs.length },
@@ -21,7 +21,6 @@ const SECTIONS = [
   { href: "/features", label: "Features", count: featureSongs.length },
   { href: "/artists", label: "Encore × Calm", note: "Two halves, one name" },
   { href: "/merch", label: "Merch", count: merch.length },
-  { href: "https://www.seedhemaut.com", label: "The real thing", note: "Their official site ↗" },
 ];
 
 const RULES = [
@@ -50,9 +49,9 @@ export default function AboutPage() {
       <header className="px-4 pt-10 pb-12 sm:px-8">
         <p className="font-mono text-[10px] tracking-[0.35em] text-[var(--accent)]">ABOUT THIS PLACE</p>
         <h1 className="font-display mt-3 text-[17vw] leading-[0.82] uppercase sm:text-[10vw]">
-          The Nation
+          Seedhe
           <br />
-          Station<span className="text-[var(--accent)]">.</span>
+          Made<span className="text-[var(--accent)]">.</span>
         </h1>
         <p className="mt-6 max-w-2xl text-lg text-[var(--fg)]/80 sm:text-xl">
           A fan-made home for seedhe maut and the SM Nation. Every bar, every era, every verse, all in one place, for the people who
@@ -74,13 +73,14 @@ export default function AboutPage() {
         <div>
           <p className="font-mono text-[10px] tracking-[0.35em] text-[var(--muted)]">01 · THE NAME</p>
           <h2 id="name-title" className="font-display mt-3 text-4xl uppercase sm:text-5xl">
-            Why “Nation Station”
+            Why “Seedhe Made”
           </h2>
         </div>
         <div className="space-y-4 text-[var(--fg)]/75">
           <p>
-            seedhe maut&apos;s fans are the <strong className="text-[var(--fg)]">Nation</strong>: SM Nation, Seedhe Maut Nation. Their own
-            site&apos;s line is “Join The Nation”. So this is the station: the stop where the Nation comes to find everything.
+            It&apos;s their own wording: “Seedhe Made” is printed on their merch, on the Seedhe Made logo mask on MAAL. And it says what
+            this place is: <strong className="text-[var(--fg)]">fan-made</strong>, made straight, for the SM Nation, the fans whose
+            line is “Join The Nation”.
           </p>
           <p>
             And the duo&apos;s name? “Seedhe maut” was slang from Calm&apos;s brother, for going all in and giving something everything
@@ -176,7 +176,7 @@ export default function AboutPage() {
               Made by a fan, for fans
             </h2>
             <p className="mt-4 text-[var(--fg)]/70">
-              The Nation Station isn&apos;t connected to seedhe maut, DL91, Azadi Records or any label or publication. The music, artwork,
+              Seedhe Made isn&apos;t connected to seedhe maut, DL91, Azadi Records or any label or publication. The music, artwork,
               names and logos belong to their owners. If something of yours is here and you&apos;d like it credited differently or taken
               down, just reach out.
             </p>

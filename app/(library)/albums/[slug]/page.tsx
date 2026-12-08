@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { DetailSkeleton } from "@/components/music/DetailSkeleton";
 import { PlayAllButton, PreviewButton, type PreviewTrack } from "@/components/audio/Player";
+import { ShareButton } from "@/components/ui/ShareButton";
 import { catalog, formatDate, links } from "@/content/catalog";
 import { albumBySlug, albums, fmtDuration, songFor, totalDuration } from "@/content/music";
 import { CREDIT_LABEL, KIND_LABEL } from "@/lib/universe";
@@ -15,11 +16,10 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/albums/[slug]">): Promise<Metadata> {
   const a = albumBySlug.get((await params).slug);
-  if (!a) return {};
+  if (!a) return { title: "Page not found" };
   return {
-    title: `${a.title} — ${a.artists}`,
+    title: `${a.title} - ${a.artists}`,
     description: `${KIND_LABEL[a.kind]}, ${formatDate(a)}. ${a.tracks.length} tracks. ${a.hook}`.trim(),
-    openGraph: a.artwork ? { images: [a.artwork] } : undefined,
   };
 }
 
@@ -53,13 +53,17 @@ async function Album({ params }: { params: Promise<{ slug: string }> }) {
   const queue = rows.map((r) => r.preview).filter((p): p is PreviewTrack => !!p);
 
   return (
-    <article>
+    // The whole page takes on the album's colours: every accent, hover and selection uses its ink.
+    <article
+      className="album-page"
+      style={{ "--accent": ink, background: `linear-gradient(180deg, ${a.tone.bg} 0, ${a.tone.bg} 40%, var(--bg) 100%)` } as React.CSSProperties}
+    >
       {/* ---------- hero ---------- */}
       <header className="relative overflow-hidden" style={{ background: a.tone.bg }}>
         {a.artwork && (
           <Image src={a.artwork} alt="" fill priority sizes="100vw" className="scale-125 object-cover opacity-30 blur-3xl" aria-hidden />
         )}
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[var(--bg)]" aria-hidden />
+        <div className="absolute inset-0" style={{ background: `linear-gradient(180deg, transparent 0%, transparent 55%, ${a.tone.bg} 100%)` }} aria-hidden />
         <div className="relative grid gap-8 px-4 pt-10 pb-12 sm:px-8 md:grid-cols-[minmax(0,420px)_1fr] md:items-end md:gap-12 md:pt-16">
           <div className="relative aspect-square w-full max-w-[420px] overflow-hidden rounded-sm" style={{ boxShadow: `0 40px 120px -30px ${ink}88` }}>
             {a.artwork ? (
@@ -89,6 +93,7 @@ async function Album({ params }: { params: Promise<{ slug: string }> }) {
               {a.spotifyAlbumId && <Out href={links.spotifyAlbum(a.spotifyAlbumId)}>Spotify</Out>}
               {a.appleId && <Out href={links.apple(a.appleId)}>Apple Music</Out>}
               {a.youtube && <Out href={links.youtube(a.youtube)}>YouTube</Out>}
+              <ShareButton title={`${a.title} - ${a.artists}`} text={`${a.title} by ${a.artists}, on Seedhe Made`} />
               <Link href={`/universe#${a.slug}`} className="px-3 py-3 font-mono text-[10px] tracking-[0.2em] uppercase underline decoration-white/25 underline-offset-4 hover:text-[var(--accent)]">
                 See it on the map
               </Link>
@@ -100,13 +105,15 @@ async function Album({ params }: { params: Promise<{ slug: string }> }) {
       {/* ---------- body ---------- */}
       <div className="grid grid-cols-1 gap-12 px-4 *:min-w-0 pt-6 sm:px-8 lg:grid-cols-[1fr_400px]">
         <section aria-labelledby="tracklist">
-          <h2 id="tracklist" className="font-mono text-[10px] tracking-[0.3em] text-[var(--muted)]">
+          <h2 id="tracklist" className="font-mono text-[10px] tracking-[0.3em]" style={{ color: ink }}>
             TRACKLIST
           </h2>
-          <ol className="mt-3 border-t border-white/10">
+          <ol className="mt-3 border-t" style={{ borderColor: `${ink}55` }}>
             {rows.map(({ t, song, preview }, n) => (
               <li key={`${t.title}-${n}`} className="group flex items-center gap-4 border-b border-white/[0.07] py-3 transition-colors hover:bg-white/[0.02]">
-                <span className="w-6 shrink-0 text-right font-mono text-xs text-[var(--muted)] tabular-nums">{t.n ?? n + 1}</span>
+                <span className="w-6 shrink-0 text-right font-mono text-xs text-[var(--muted)] tabular-nums transition-colors group-hover:text-[var(--accent)]">
+                  {t.n ?? n + 1}
+                </span>
                 {preview ? <PreviewButton track={preview} queue={queue} size="sm" tone={ink} /> : <span className="w-8" />}
                 <div className="min-w-0 flex-1">
                   {song ? (
@@ -188,14 +195,15 @@ async function Album({ params }: { params: Promise<{ slug: string }> }) {
             <Link
               key={x.slug}
               href={`/albums/${x.slug}`}
-              className={`group flex items-center gap-4 p-4 transition-colors hover:bg-white/[0.03] sm:p-8 ${k === 1 ? "flex-row-reverse border-l border-white/10 text-right" : ""}`}
+              className={`group flex items-center gap-4 p-4 transition-colors sm:p-8 ${k === 1 ? "flex-row-reverse border-l border-white/10 text-right" : ""}`}
+              style={{ "--next": x.tone.ink, "--next-bg": x.tone.bg } as React.CSSProperties}
             >
               <div className="relative h-16 w-16 shrink-0 overflow-hidden sm:h-24 sm:w-24">
                 {x.artwork && <Image src={x.artwork} alt="" fill sizes="96px" className="object-cover" />}
               </div>
               <div className="min-w-0">
                 <p className="font-mono text-[9px] tracking-[0.3em] text-[var(--muted)]">{k === 0 ? "← PREVIOUS" : "NEXT →"}</p>
-                <p className="font-display truncate text-2xl uppercase transition-colors group-hover:text-[var(--accent)] sm:text-4xl">{x.title}</p>
+                <p className="font-display truncate text-2xl uppercase transition-colors group-hover:text-[var(--next)] sm:text-4xl">{x.title}</p>
                 <p className="font-mono text-[10px] text-[var(--muted)]">{x.date.slice(0, 4)}</p>
               </div>
             </Link>

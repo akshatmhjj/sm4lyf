@@ -13,14 +13,16 @@ Sources (all fetched 2026-12-08):
 Run:  python3 -I scripts/catalog/build.py
 """
 import json
+import os
 import re
 import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-RAW = Path(__file__).resolve().parent / "raw"
-OUT = ROOT / "content" / "catalog.json"
-RETRIEVED = "2026-12-08"
+# refresh.py points these somewhere else for a dry run.
+RAW = Path(os.environ.get("CATALOG_RAW") or Path(__file__).resolve().parent / "raw")
+OUT = Path(os.environ.get("CATALOG_OUT") or ROOT / "content" / "catalog.json")
+RETRIEVED = os.environ.get("CATALOG_DATE") or "2026-12-08"
 
 WIKI = {"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Seedhe_Maut"}
 
@@ -370,8 +372,9 @@ for r in releases:
     if r["kind"] in ("album", "mixtape", "ep", "compilation", "project") and r["tracks"]:
         md.append(f"\n### {r['title']} - {r['date']}\n")
         md += [f"{t['n']}. {t['title']}{' ▶' if t['youtube'] else ''}" for t in r["tracks"]]
-(ROOT / "docs").mkdir(exist_ok=True)
-(ROOT / "docs" / "catalog.md").write_text("\n".join(md) + "\n")
+DOCS = Path(os.environ.get("CATALOG_DOCS") or ROOT / "docs")
+DOCS.mkdir(exist_ok=True)
+(DOCS / "catalog.md").write_text("\n".join(md) + "\n")
 
 from collections import Counter
 print("releases", len(releases), "tracks", sum(len(r["tracks"]) for r in releases))

@@ -5,7 +5,7 @@ import { catalog, formatDate, releases } from "@/content/catalog";
 import { songFor, songs } from "@/content/music";
 
 export const metadata: Metadata = {
-  title: "The map — every release",
+  title: "The map - every release",
   description:
     "Every seedhe maut release on one map: duo albums and singles, Encore ABJ and Calm solo work, and every feature - with official embeds and previews.",
 };

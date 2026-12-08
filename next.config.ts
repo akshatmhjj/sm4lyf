@@ -4,6 +4,9 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   images: {
+    // AVIF first (smallest), WebP as the fallback.
+    formats: ["image/avif", "image/webp"],
+    minimumCacheTTL: 60 * 60 * 24 * 7,
     // Official cover art (Apple), video thumbnails (YouTube), artist and press photos
     remotePatterns: [
       { protocol: "https", hostname: "*.mzstatic.com" },

@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { DetailSkeleton } from "@/components/music/DetailSkeleton";
 import { PreviewButton } from "@/components/audio/Player";
+import { ShareButton } from "@/components/ui/ShareButton";
 import { bySlug, formatDate, links } from "@/content/catalog";
 import { albumBySlug, fmtDuration, songBySlug, songs } from "@/content/music";
 import { CREDIT_COLOR, CREDIT_LABEL, KIND_LABEL } from "@/lib/universe";
@@ -15,11 +16,10 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/music/[slug]">): Promise<Metadata> {
   const s = songBySlug.get((await params).slug);
-  if (!s) return {};
+  if (!s) return { title: "Page not found" };
   return {
-    title: `${s.title} — ${s.artists}`,
+    title: `${s.title} - ${s.artists}`,
     description: `${s.title} by ${s.artists}, released ${formatDate(s)}. Listen to a preview and find every release it's on.`,
-    openGraph: s.artwork ? { images: [s.artwork] } : undefined,
   };
 }
 
@@ -95,6 +95,7 @@ async function Song({ params }: { params: Promise<{ slug: string }> }) {
               )}
               {s.appleTrackId && <Out href={`https://music.apple.com/in/song/${s.appleTrackId}`}>Apple Music</Out>}
               {s.youtube && <Out href={links.youtube(s.youtube)}>YouTube</Out>}
+              <ShareButton title={`${s.title} - ${s.artists}`} text={`${s.title} by ${s.artists}, on Seedhe Made`} />
               <Link
                 href={`/universe#${first.slug}`}
                 className="px-2 py-3 font-mono text-[10px] tracking-[0.2em] uppercase underline decoration-white/25 underline-offset-4 hover:text-[var(--accent)]"

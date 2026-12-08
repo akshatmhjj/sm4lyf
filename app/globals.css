@@ -98,3 +98,48 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+/* Tour map: the route draws itself in, the next show pulses. */
+.tour-route {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: tour-draw 3.2s cubic-bezier(0.6, 0, 0.2, 1) 0.3s forwards;
+}
+@keyframes tour-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.tour-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tour-pulse 1.8s ease-out infinite;
+}
+@keyframes tour-pulse {
+  from {
+    transform: scale(0.4);
+    opacity: 0.6;
+  }
+  to {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tour-route {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .tour-pulse {
+    animation: none;
+  }
+}
+
+/* Album pages wear their own colours. */
+.album-page ::selection {
+  background: var(--accent);
+  color: #07060a;
+}
+.album-page nav a:hover {
+  background: color-mix(in srgb, var(--next-bg) 70%, transparent);
+}

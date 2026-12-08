@@ -4,12 +4,14 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const LINKS: { href: string; label: string; wide?: boolean }[] = [
+  { href: "/start", label: "Start", wide: true },
   { href: "/universe", label: "Universe" },
   { href: "/music", label: "Music" },
   { href: "/albums", label: "Albums" },
   { href: "/features", label: "Feat." },
   { href: "/artists", label: "Duo" },
-  // No room on a phone: these two live in the footer there.
+  // Wide-only links have no room on a phone: they live in the footer there.
+  { href: "/tour", label: "Tour", wide: true },
   { href: "/merch", label: "Merch", wide: true },
   { href: "/about", label: "About", wide: true },
 ];

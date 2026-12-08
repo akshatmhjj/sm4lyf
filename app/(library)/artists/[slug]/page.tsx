@@ -18,11 +18,10 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/artists/[slug]">): Promise<Metadata> {
   const a = artistBySlug.get((await params).slug as "encore" | "calm");
-  if (!a) return {};
+  if (!a) return { title: "Page not found" };
   return {
     title: `${a.alias} (${a.name})`,
     description: `${a.alias}: ${a.roles.join(", ").toLowerCase()}, one half of seedhe maut. From ${a.from}. Solo work, features and previews.`,
-    openGraph: { images: [a.photo] },
   };
 }
 

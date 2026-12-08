@@ -11,11 +11,16 @@ const sans = Inter({ variable: "--font-sans", subsets: ["latin"] });
 const mono = JetBrains_Mono({ variable: "--font-mono", subsets: ["latin"] });
 const deva = Noto_Sans_Devanagari({ variable: "--font-deva", weight: ["800", "900"], subsets: ["devanagari"] });
 
+/** Where the site lives, for absolute links in previews. Vercel fills this in itself when unset. */
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL;
+
 export const metadata: Metadata = {
-  title: { default: "The Nation Station — a seedhe maut fan site", template: "%s · The Nation Station" },
-  description: "Encore ABJ × Calm. Every era, every song, every feature — a fan-made home for seedhe maut and the SM Nation.",
-  applicationName: "The Nation Station",
-  openGraph: { siteName: "The Nation Station", type: "website" },
+  ...(SITE_URL ? { metadataBase: new URL(SITE_URL) } : {}),
+  title: { default: "Seedhe Made - a seedhe maut fan site", template: "%s · Seedhe Made" },
+  description: "Encore ABJ × Calm. Every era, every song, every feature - a fan-made home for seedhe maut and the SM Nation.",
+  applicationName: "Seedhe Made",
+  openGraph: { siteName: "Seedhe Made", type: "website" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
