@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# THE NATION STATION ⚔️
 
-First, run the development server:
+### Every bar, every era, every verse, all in one place.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+**A fan-made home for seedhe maut and the SM Nation.**
+**Encore ABJ × Calm · DL91 · 2016 → 2026**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+</div>
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Kya challa?
 
-## Learn More
+seedhe maut's story is all over the place: albums, mixtapes, EPs, loose singles, two solo careers
+and guest verses on half the scene's songs. Some of it is on Spotify, some on YouTube, and some is
+buried in old articles.
 
-To learn more about Next.js, take a look at the following resources:
+**The Nation Station puts it all in one place.** It's a website you scroll through like a story and
+dig through like a crate of records, from the 2016 days before the name to the SMX World Tour and now.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+If you're new, it tells you who they are and where to start.
+If you've been in the Nation since *Bayaan*, it's the full archive you've always wanted.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## What you'll find
 
-## Deploy on Vercel
+### 🎬 The story
+Scroll from the start: how two Delhi rappers met, became one name, and built an era with every
+project. It plays out like a short film as you move down the page.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 🌌 The map
+Every release they've ever put out, laid out on one timeline you can zoom and drag around like a map.
+It has separate rows for seedhe maut, for Encore ABJ solo, for Calm solo, and for every feature on someone else's track.
+Tap anything to see the tracklist and where to listen.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 🎵 Every song
+106 releases and 228 tracks, sorted into crates you can flip through. Search a song, filter by year
+or by who's on it, and play a short official preview straight from the page. The preview keeps
+playing while you look around the rest of the site.
+
+### 💿 Every album
+*Bayaan*, *न*, *Nayaab*, *Lunch Break*, *Shakti*, *DL91 FM* and the rest, each on a record wall with
+its full tracklist.
+
+### 🎤 Encore × Calm
+- **Two halves, one name.** Pick a side and step into Encore ABJ's or Calm's own page.
+- **How they got here.** Real photos from 2017 to 2026 that start faded and come back to full colour as you scroll toward today.
+- **On stage.** A strip of live shots from the road.
+- **Side by side.** The two of them, compared.
+- **Their own work.** Each member's solo projects, singles, features and the tracks from before the duo.
+
+## Made with love, done properly
+
+- **Real photos only.** Nothing generic. Every photo shows them and credits who took it.
+- **Facts you can trust.** Every release links to where it was confirmed. If a date isn't certain, the site says so instead of guessing.
+- **Works on your phone,** not just on a big screen.
+
+## Not official
+
+This is an **unofficial, non-commercial fan project** made by a fan for fans. It isn't connected
+to seedhe maut, DL91, Azadi Records or any label or publication.
+
+- The music, artwork, names and logos belong to their owners.
+- No songs are uploaded here. The site only plays the short official previews and links you to the real platforms.
+- Every photo is credited and links back to where it was first published. If something of yours is
+  here and you'd like it credited differently or taken down, just reach out.
+
+**Go support the real thing:**
+[seedhemaut.com](https://www.seedhemaut.com) ·
+[YouTube](https://www.youtube.com/@SeedheMaut) ·
+[Instagram](https://www.instagram.com/seedhemaut/)
+
+<div align="center">
+<br/>
+
+**Join the Nation. ⚔️**
+
+</div>
