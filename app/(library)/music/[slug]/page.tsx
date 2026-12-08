@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: PageProps<"/music/[slug]">): 
   const s = songBySlug.get((await params).slug);
   if (!s) return {};
   return {
-    title: `${s.title} - ${s.artists} | seedhe maut`,
+    title: `${s.title} — ${s.artists}`,
     description: `${s.title} by ${s.artists}, released ${formatDate(s)}. Listen to a preview and find every release it's on.`,
     openGraph: s.artwork ? { images: [s.artwork] } : undefined,
   };

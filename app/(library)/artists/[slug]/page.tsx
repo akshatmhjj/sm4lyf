@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/artists/[slug]">)
   const a = artistBySlug.get((await params).slug as "encore" | "calm");
   if (!a) return {};
   return {
-    title: `${a.alias} (${a.name}) - seedhe maut`,
+    title: `${a.alias} (${a.name})`,
     description: `${a.alias}: ${a.roles.join(", ").toLowerCase()}, one half of seedhe maut. From ${a.from}. Solo work, features and previews.`,
     openGraph: { images: [a.photo] },
   };

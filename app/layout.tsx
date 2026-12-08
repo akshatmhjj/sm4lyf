@@ -12,8 +12,10 @@ const mono = JetBrains_Mono({ variable: "--font-mono", subsets: ["latin"] });
 const deva = Noto_Sans_Devanagari({ variable: "--font-deva", weight: ["800", "900"], subsets: ["devanagari"] });
 
 export const metadata: Metadata = {
-  title: "seedhe maut - the universe",
-  description: "Encore ABJ and Calm. Every era, every song, every feature - a fan-built universe of seedhe maut.",
+  title: { default: "The Nation Station — a seedhe maut fan site", template: "%s · The Nation Station" },
+  description: "Encore ABJ × Calm. Every era, every song, every feature — a fan-made home for seedhe maut and the SM Nation.",
+  applicationName: "The Nation Station",
+  openGraph: { siteName: "The Nation Station", type: "website" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

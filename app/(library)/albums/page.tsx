@@ -5,7 +5,7 @@ import { albums, totalDuration } from "@/content/music";
 import { CREDIT_LABEL, KIND_LABEL } from "@/lib/universe";
 
 export const metadata: Metadata = {
-  title: "Albums - seedhe maut",
+  title: "Albums",
   description: "Every seedhe maut album, mixtape and EP, plus Encore ABJ and Calm's solo projects - tracklists, previews and official embeds.",
 };
 

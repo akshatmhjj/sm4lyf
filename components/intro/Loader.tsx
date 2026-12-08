@@ -85,9 +85,10 @@ export function Loader({ logoSrc }: { logoSrc: string | null }) {
             transition={{ duration: 0.5 }}
           >
             <motion.p
-              className="font-deva text-[var(--accent)] text-3xl sm:text-5xl"
-              initial={{ clipPath: "inset(0 100% 0 0)" }}
-              animate={{ clipPath: "inset(0 0% 0 0)" }}
+              className="font-deva text-[var(--accent)] text-3xl leading-[1.5] sm:text-5xl"
+              // The wipe reaches past the line box so the matras above (ी, े) aren't cut off.
+              initial={{ clipPath: "inset(-0.5em 100% -0.5em 0)" }}
+              animate={{ clipPath: "inset(-0.5em 0% -0.5em 0)" }}
               transition={{ duration: 1, ease: "easeInOut" }}
             >
               सीधे मौत

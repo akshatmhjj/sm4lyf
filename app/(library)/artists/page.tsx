@@ -7,7 +7,7 @@ import { duoPhoto } from "@/content/eras";
 import { evolution, live } from "@/content/gallery";
 
 export const metadata: Metadata = {
-  title: "Encore ABJ & Calm - seedhe maut",
+  title: "Encore ABJ × Calm",
   description: "The two halves of seedhe maut: Encore ABJ (Abhijay Negi) and Calm (Siddhant Sharma). Profiles, solo work and features.",
   openGraph: { images: [duoPhoto.src] },
 };

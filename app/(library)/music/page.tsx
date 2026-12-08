@@ -4,7 +4,7 @@ import { songs } from "@/content/music";
 import { toLibSong } from "@/lib/libSongs";
 
 export const metadata: Metadata = {
-  title: "Every song - seedhe maut",
+  title: "Every song",
   description: "Every seedhe maut song, every Encore ABJ and Calm solo track and every feature - searchable, with 30-second previews.",
 };
 

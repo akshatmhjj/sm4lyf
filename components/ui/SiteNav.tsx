@@ -3,11 +3,15 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const LINKS = [
+const LINKS: { href: string; label: string; wide?: boolean }[] = [
   { href: "/universe", label: "Universe" },
   { href: "/music", label: "Music" },
   { href: "/albums", label: "Albums" },
+  { href: "/features", label: "Feat." },
   { href: "/artists", label: "Duo" },
+  // No room on a phone: these two live in the footer there.
+  { href: "/merch", label: "Merch", wide: true },
+  { href: "/about", label: "About", wide: true },
 ];
 
 /** Top bar for the library pages: wordmark home, then the three ways in. */
@@ -25,7 +29,7 @@ export function SiteNav() {
         {LINKS.map((l) => {
           const active = path === l.href || path.startsWith(l.href + "/");
           return (
-            <li key={l.href}>
+            <li key={l.href} className={l.wide ? "hidden md:block" : undefined}>
               <Link
                 href={l.href}
                 aria-current={active ? "page" : undefined}

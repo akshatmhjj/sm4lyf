@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "www.seedhemaut.com", pathname: "/wp-content/**" },
       { protocol: "https", hostname: "www.vice.com", pathname: "/wp-content/uploads/**" },
       { protocol: "https", hostname: "upload.wikimedia.org", pathname: "/wikipedia/commons/**" },
+      { protocol: "https", hostname: "cdn.shopify.com", pathname: "/s/files/1/1005/3537/**" },
     ],
   },
   partialPrefetching: true,
