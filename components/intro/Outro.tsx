@@ -38,7 +38,7 @@ export function Outro() {
         <span className="font-mono text-[10px] tracking-[0.3em] text-[var(--muted)]">EVERY SONG · EVERY FEATURE · ON ONE MAP</span>
         <div className="mt-6 flex gap-6 font-mono text-[11px] tracking-[0.3em]">
           <Link href="/music" className="underline decoration-white/25 underline-offset-8 transition-colors hover:text-[var(--accent)]">
-            EVERY SONG
+            SONGS
           </Link>
           <Link href="/albums" className="underline decoration-white/25 underline-offset-8 transition-colors hover:text-[var(--accent)]">
             ALBUMS
